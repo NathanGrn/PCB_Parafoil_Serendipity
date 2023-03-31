@@ -1,0 +1,6 @@
+*-cache*
+*-bak
+*.bak
+*.csv
+*.xml
+pcb_parafoil_serendipity-backups
