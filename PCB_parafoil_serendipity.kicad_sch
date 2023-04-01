@@ -1,5 +1,23 @@
 (kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 9b0b9b5c-55b3-4277-a988-4716881df52d)
+
   (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+
+  (title_block
+    (title "PCB_Parafoil_serendipity")
+    (date "2023-04-01")
+    (rev "1.0")
+    (company "Club Robotique Esisar")
+    (comment 1 "Alexis Moyart (xxx@xxx.xxx)")
+    (comment 2 "Nathan Garnier (nathan.garnier@pm.me)")
+  )
+
+  (lib_symbols
+  )
+
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
 )
