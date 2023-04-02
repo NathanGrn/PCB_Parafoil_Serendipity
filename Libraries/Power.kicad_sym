@@ -776,5 +776,10 @@
         (number "3" (effects (font (size 1.016 1.016))))
       )
     )
+    (symbol "TSR_2-2450_0_1"
+      (text "DC/DC\n5V 2A" (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+    )
   )
 )
