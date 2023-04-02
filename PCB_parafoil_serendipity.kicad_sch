@@ -501,7 +501,7 @@
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0.0000))
     (uuid 7813d57c-fa2e-4b9e-9613-f6b31d04507c)
-    (property "Sheetname" "Connecteurs" (at 17.78 17.0684 0)
+    (property "Sheetname" "Connecteurs & Isolation IO" (at 17.78 17.0684 0)
       (effects (font (size 1.27 1.27)) (justify left bottom))
     )
     (property "Sheetfile" "connecteurs.kicad_sch" (at 17.78 66.6246 0)
@@ -510,6 +510,23 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d" (page "2"))
+      )
+    )
+  )
+
+  (sheet (at 16.51 148.59) (size 83.82 45.72) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0000))
+    (uuid eae6f9da-f85b-4197-ba55-9f0313c1f9e6)
+    (property "Sheetname" "Alimentations" (at 16.51 147.8784 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "alimentations.kicad_sch" (at 16.51 194.8946 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "PCB_parafoil_serendipity"
+        (path "/9b0b9b5c-55b3-4277-a988-4716881df52d" (page "3"))
       )
     )
   )
