@@ -4251,7 +4251,7 @@
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))
   )
-  (model "${KIPRJMOD}/Libraries/3D_SHAPES/MCUs/Raspberry Pi Zero 2 W.STEP"
+  (model "${KIPRJMOD}/Libraries/3D_SHAPES/MCU/Raspberry Pi Zero 2 W.STEP"
     (offset (xyz -11.5 0 10))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 90))
