@@ -1970,7 +1970,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 262.89 86.36 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 0b976c4c-a8b1-4dc1-aabd-babbcf0d56bf)
-    (property "Reference" "#PWR_3V3_ISO?" (at 269.24 86.36 0)
+    (property "Reference" "#PWR_3V3_ISO0101" (at 269.24 86.36 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 265.43 86.36 90)
@@ -1986,7 +1986,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_3V3_ISO?") (unit 1)
+          (reference "#PWR_3V3_ISO0101") (unit 1)
         )
       )
     )
@@ -1995,7 +1995,7 @@
   (symbol (lib_id "Power:GND") (at 110.49 49.53 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1a3ed193-00a2-4cba-a174-f2629d4f0a24)
-    (property "Reference" "#PWR_GND?" (at 110.49 55.88 0)
+    (property "Reference" "#PWR_GND0102" (at 110.49 55.88 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 110.49 54.61 0)
@@ -2011,7 +2011,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_GND?") (unit 1)
+          (reference "#PWR_GND0102") (unit 1)
         )
       )
     )
@@ -2058,7 +2058,7 @@
   (symbol (lib_id "Power:+Vin") (at 67.31 86.36 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1c2d7ed3-3811-4a7c-942c-912fffcf189a)
-    (property "Reference" "#PWR_VIN?" (at 71.12 86.36 0)
+    (property "Reference" "#PWR_VIN0103" (at 71.12 86.36 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+Vin" (at 63.5 86.995 90)
@@ -2074,7 +2074,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_VIN?") (unit 1)
+          (reference "#PWR_VIN0103") (unit 1)
         )
       )
     )
@@ -2150,7 +2150,7 @@
   (symbol (lib_id "Power:GND_iso") (at 259.08 96.52 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 29aa2a8d-c0a3-4c8e-b892-f00ec5497952)
-    (property "Reference" "#PWR_GND_ISO?" (at 259.08 101.6 0)
+    (property "Reference" "#PWR_GND_ISO0102" (at 259.08 101.6 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 258.7625 100.33 0)
@@ -2166,7 +2166,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_GND_ISO?") (unit 1)
+          (reference "#PWR_GND_ISO0102") (unit 1)
         )
       )
     )
@@ -2175,7 +2175,7 @@
   (symbol (lib_id "Power:GND") (at 95.25 100.33 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 2d36d3e7-ba20-4c74-b719-a0993dc40cb6)
-    (property "Reference" "#PWR_GND?" (at 95.25 106.68 0)
+    (property "Reference" "#PWR_GND0101" (at 95.25 106.68 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 95.25 104.14 0)
@@ -2191,7 +2191,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_GND?") (unit 1)
+          (reference "#PWR_GND0101") (unit 1)
         )
       )
     )
@@ -2200,7 +2200,7 @@
   (symbol (lib_id "Power:+5V_iso") (at 177.8 86.36 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 304c5575-49c7-4a0f-996a-408dd17d920d)
-    (property "Reference" "#PWR_5_ISO?" (at 173.99 86.36 0)
+    (property "Reference" "#PWR_5_ISO0101" (at 173.99 86.36 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V_iso" (at 181.61 86.36 90)
@@ -2216,7 +2216,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_5_ISO?") (unit 1)
+          (reference "#PWR_5_ISO0101") (unit 1)
         )
       )
     )
@@ -2282,7 +2282,7 @@
   (symbol (lib_id "Power:GND") (at 172.72 43.18 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 34076cc4-8183-41e4-b229-f20a4af33ffd)
-    (property "Reference" "#PWR_GND?" (at 172.72 49.53 0)
+    (property "Reference" "#PWR_GND0103" (at 172.72 49.53 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 172.72 48.26 0)
@@ -2298,7 +2298,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_GND?") (unit 1)
+          (reference "#PWR_GND0103") (unit 1)
         )
       )
     )
@@ -2603,7 +2603,7 @@
   (symbol (lib_id "Power:GND_iso") (at 219.71 96.52 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 5d8761c2-63b6-4b2c-a6c0-d51e6c933ed7)
-    (property "Reference" "#PWR_GND_ISO?" (at 219.71 101.6 0)
+    (property "Reference" "#PWR_GND_ISO0101" (at 219.71 101.6 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 219.3925 100.33 0)
@@ -2619,7 +2619,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_GND_ISO?") (unit 1)
+          (reference "#PWR_GND_ISO0101") (unit 1)
         )
       )
     )
@@ -2628,7 +2628,7 @@
   (symbol (lib_id "Power:+5V_iso") (at 218.44 86.36 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 639d0d16-cb70-4745-abe8-4bfa7abcf170)
-    (property "Reference" "#PWR_5_ISO?" (at 222.25 86.36 0)
+    (property "Reference" "#PWR_5_ISO0102" (at 222.25 86.36 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V_iso" (at 214.63 86.36 90)
@@ -2644,7 +2644,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_5_ISO?") (unit 1)
+          (reference "#PWR_5_ISO0102") (unit 1)
         )
       )
     )
@@ -2942,7 +2942,7 @@
   (symbol (lib_id "Power:+5V") (at 172.72 35.56 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 9ab72638-da5f-4d68-94d4-6c86a0b16781)
-    (property "Reference" "#PWR_?" (at 168.91 35.56 0)
+    (property "Reference" "#PWR_0101" (at 168.91 35.56 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V" (at 175.26 35.56 90)
@@ -2958,7 +2958,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_?") (unit 1)
+          (reference "#PWR_0101") (unit 1)
         )
       )
     )
@@ -3112,7 +3112,7 @@
   (symbol (lib_id "Power:+Vin") (at 67.31 181.61 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid aea61606-a208-480b-bf11-439df174aa78)
-    (property "Reference" "#PWR_VIN?" (at 71.12 181.61 0)
+    (property "Reference" "#PWR_VIN0102" (at 71.12 181.61 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+Vin" (at 63.5 181.61 90)
@@ -3128,7 +3128,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_VIN?") (unit 1)
+          (reference "#PWR_VIN0102") (unit 1)
         )
       )
     )
@@ -3343,7 +3343,7 @@
   (symbol (lib_id "Power:+Vin") (at 67.31 35.56 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ca6f0020-4427-4b55-b9d1-cd356ea84a87)
-    (property "Reference" "#PWR_VIN?" (at 71.12 35.56 0)
+    (property "Reference" "#PWR_VIN0101" (at 71.12 35.56 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+Vin" (at 63.5 36.195 90)
@@ -3359,7 +3359,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_VIN?") (unit 1)
+          (reference "#PWR_VIN0101") (unit 1)
         )
       )
     )
@@ -3368,7 +3368,7 @@
   (symbol (lib_id "Power:GND_iso") (at 177.8 100.33 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid cad704d4-a64f-4d1e-8ba0-d07aa3061c1b)
-    (property "Reference" "#PWR_GND_ISO?" (at 177.8 105.41 0)
+    (property "Reference" "#PWR_GND_ISO0103" (at 177.8 105.41 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 177.4825 104.14 0)
@@ -3384,7 +3384,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/eae6f9da-f85b-4197-ba55-9f0313c1f9e6"
-          (reference "#PWR_GND_ISO?") (unit 1)
+          (reference "#PWR_GND_ISO0103") (unit 1)
         )
       )
     )

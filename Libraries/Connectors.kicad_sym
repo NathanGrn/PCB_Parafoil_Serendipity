@@ -60,7 +60,7 @@
       )
     )
   )
-  (symbol "Conn_Rpi0_2W" (pin_names (offset 1)) (in_bom no) (on_board no)
+  (symbol "Conn_Rpi0_2W" (pin_names (offset 1)) (in_bom no) (on_board yes)
     (property "Reference" "J" (at 20.32 -21.59 0)
       (effects (font (size 1.27 1.27)))
     )
