@@ -1935,11 +1935,11 @@
         )
       )
     )
-    (symbol "Others:SolderJumper_2_Bridged" (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
-      (property "Reference" "JP" (at 0 2.032 0)
+    (symbol "Others:SolderBridge_2_Bridged" (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "SB" (at 0 2.032 0)
         (effects (font (size 1.27 1.27)))
       )
-      (property "Value" "SolderJumper_2_Bridged" (at 0 -2.54 0)
+      (property "Value" "Bridged" (at 0 -2.54 0)
         (effects (font (size 1.27 1.27)))
       )
       (property "Footprint" "Others:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (at 0 -5.715 0)
@@ -1957,7 +1957,7 @@
       (property "ki_fp_filters" "SolderJumper*Bridged*" (at 0 0 0)
         (effects (font (size 1.27 1.27)) hide)
       )
-      (symbol "SolderJumper_2_Bridged_0_1"
+      (symbol "SolderBridge_2_Bridged_0_1"
         (rectangle (start -0.508 0.508) (end 0.508 -0.508)
           (stroke (width 0) (type default))
           (fill (type outline))
@@ -1995,7 +1995,7 @@
           (fill (type outline))
         )
       )
-      (symbol "SolderJumper_2_Bridged_1_1"
+      (symbol "SolderBridge_2_Bridged_1_1"
         (pin passive line (at -3.81 0 0) (length 2.54)
           (name "A" (effects (font (size 1.27 1.27))))
           (number "1" (effects (font (size 1.27 1.27))))
@@ -2006,11 +2006,11 @@
         )
       )
     )
-    (symbol "Others:SolderJumper_2_Open" (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
-      (property "Reference" "JP" (at 0 2.032 0)
+    (symbol "Others:SolderBridge_2_Open" (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "SB" (at 0 2.032 0)
         (effects (font (size 1.27 1.27)))
       )
-      (property "Value" "SolderJumper_2_Open" (at 0 -2.54 0)
+      (property "Value" "Open" (at 0 -2.54 0)
         (effects (font (size 1.27 1.27)))
       )
       (property "Footprint" "Others:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" (at -0.635 -5.08 0)
@@ -2028,7 +2028,7 @@
       (property "ki_fp_filters" "SolderJumper*Open*" (at 0 0 0)
         (effects (font (size 1.27 1.27)) hide)
       )
-      (symbol "SolderJumper_2_Open_0_1"
+      (symbol "SolderBridge_2_Open_0_1"
         (arc (start -0.254 1.016) (mid -1.2656 0) (end -0.254 -1.016)
           (stroke (width 0) (type default))
           (fill (type none))
@@ -2062,7 +2062,7 @@
           (fill (type outline))
         )
       )
-      (symbol "SolderJumper_2_Open_1_1"
+      (symbol "SolderBridge_2_Open_1_1"
         (pin passive line (at -3.81 0 0) (length 2.54)
           (name "A" (effects (font (size 1.27 1.27))))
           (number "1" (effects (font (size 1.27 1.27))))
@@ -2168,7 +2168,7 @@
       (symbol "TestPoint_1_1"
         (pin passive line (at 0 0 90) (length 1.27)
           (name "TP" (effects (font (size 1.27 1.27))))
-          (number "" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
         )
       )
     )
@@ -2852,13 +2852,16 @@
       (property "Reference" "R" (at 3.175 1.27 0)
         (effects (font (size 1.27 1.27)) (justify left bottom))
       )
-      (property "Value" "49R9 1%" (at 0 -2.54 0)
+      (property "Value" "49R9" (at 0 -2.54 0)
         (effects (font (size 1.27 1.27)) (justify left bottom))
       )
       (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 4.445 -5.08 0)
         (effects (font (size 1.27 1.27)) (justify bottom) hide)
       )
-      (property "Datasheet" "" (at 7.62 -14.605 0)
+      (property "Datasheet" "https://www.mouser.dk/datasheet/2/427/mcxhp-1761971.pdf" (at 6.35 -10.16 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Ref Mouser" "594-MCU0805PD4999DP5 " (at 1.27 -7.62 0)
         (effects (font (size 1.27 1.27)) hide)
       )
       (property "ki_description" "Resistor in 0805 package " (at 0 0 0)
@@ -3083,7 +3086,7 @@
         )
       )
       (symbol "+Vout_fuse_1_1"
-        (pin power_out line (at 0 0 90) (length 0) hide
+        (pin power_in line (at 0 0 90) (length 0) hide
           (name "+Vout_fuse" (effects (font (size 1.27 1.27))))
           (number "1" (effects (font (size 1.27 1.27))))
         )
@@ -3123,7 +3126,7 @@
         )
       )
       (symbol "GND_1_1"
-        (pin power_out line (at 0 0 270) (length 0) hide
+        (pin power_in line (at 0 0 270) (length 0) hide
           (name "GND" (effects (font (size 1.27 1.27))))
           (number "1" (effects (font (size 1.27 1.27))))
         )
@@ -3245,7 +3248,7 @@
         )
       )
       (symbol "GND_iso_1_1"
-        (pin power_out line (at 0 0 270) (length 0) hide
+        (pin power_in line (at 0 0 270) (length 0) hide
           (name "GND_iso" (effects (font (size 1.27 1.27))))
           (number "1" (effects (font (size 1.27 1.27))))
         )
@@ -3428,6 +3431,7 @@
       )
     )
   )
+
 
   (junction (at 138.43 220.98) (diameter 0) (color 0 0 0 0)
     (uuid 0288e42f-674c-4f25-8fa7-fab965172647)
@@ -3918,6 +3922,10 @@
     (stroke (width 0) (type default))
     (uuid 08794f72-5dd2-40ee-8d38-eb5ec5e9c1df)
   )
+  (wire (pts (xy 308.61 63.5) (xy 331.47 63.5))
+    (stroke (width 0) (type default))
+    (uuid 08849048-4934-4f99-8e89-fa18d08c76a6)
+  )
   (wire (pts (xy 135.89 210.82) (xy 139.7 210.82))
     (stroke (width 0) (type default))
     (uuid 08d2935e-c484-45a9-abd1-e3e73402cb6c)
@@ -4377,6 +4385,11 @@
     (uuid 4572bc04-190f-4657-a07f-2610d730cbcf)
   )
 
+  (bus (pts (xy 284.48 236.22) (xy 290.83 236.22))
+    (stroke (width 0) (type default))
+    (uuid 461256af-88b2-47e8-8e37-f6c8c07532f6)
+  )
+
   (wire (pts (xy 275.59 114.3) (xy 276.86 114.3))
     (stroke (width 0) (type default))
     (uuid 4670d850-b869-4d73-8e51-454ef3213bdf)
@@ -4539,11 +4552,6 @@
     (stroke (width 0) (type default))
     (uuid 57d3871c-2cb5-400c-99cf-02937adf7c87)
   )
-  (bus (pts (xy 284.48 236.22) (xy 290.83 236.22))
-    (stroke (width 0) (type default))
-    (uuid 58c4b2e8-f885-4669-8ab8-09639b7f25c6)
-  )
-
   (wire (pts (xy 157.48 38.1) (xy 165.1 38.1))
     (stroke (width 0) (type default))
     (uuid 58fa111f-3b85-4ab1-b6c5-78cfca5d6a44)
@@ -4606,10 +4614,6 @@
     (uuid 5f9b40f9-a356-400a-a2f0-9f10d39e5aec)
   )
 
-  (wire (pts (xy 278.13 236.22) (xy 279.4 236.22))
-    (stroke (width 0) (type default))
-    (uuid 60be43b7-1fc1-4aaf-9a77-4f062e6b24a9)
-  )
   (wire (pts (xy 326.39 129.54) (xy 327.66 129.54))
     (stroke (width 0) (type default))
     (uuid 60d20a93-d07e-49a7-b1a5-97e38cd10091)
@@ -4979,10 +4983,6 @@
   (wire (pts (xy 187.96 67.31) (xy 191.77 67.31))
     (stroke (width 0) (type default))
     (uuid ab028aba-3260-4288-be03-39131b88474f)
-  )
-  (wire (pts (xy 308.61 63.5) (xy 331.47 63.5))
-    (stroke (width 0) (type default))
-    (uuid ab565c60-3a7f-4f2c-a7bf-e11095eb5794)
   )
   (wire (pts (xy 170.18 67.31) (xy 172.72 67.31))
     (stroke (width 0) (type default))
@@ -5963,6 +5963,14 @@
     (uuid e8fad472-d478-4c15-88cf-9245119a7d18)
   )
 
+  (netclass_flag "" (length 2.54) (shape diamond) (at 275.59 143.51 90) (fields_autoplaced)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 963865e0-f9f4-4a96-816b-501f9910b89d)
+    (property "Power " "" (at 273.05 142.3035 90)
+      (effects (font (size 1.27 1.27) italic) (justify left))
+    )
+  )
+
   (symbol (lib_id "Passive:R_0805") (at 193.04 31.75 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 00653de8-2f63-40ca-b336-c1ee1e0bfe54)
@@ -6411,7 +6419,10 @@
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 320.04 114.935 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
-    (property "Datasheet" "" (at 310.515 118.11 0)
+    (property "Datasheet" "https://www.mouser.dk/datasheet/2/427/mcxhp-1761971.pdf" (at 310.515 118.11 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Ref Mouser" "594-MCU0805PD4999DP5 " (at 317.5 111.76 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid 10ccb286-8423-441f-b0a3-c8dab56daa37))
@@ -6634,7 +6645,7 @@
     (property "Datasheet" "" (at 294.005 187.96 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "" (uuid b2df61e7-43bf-4903-8d03-ff838bd1d38d))
+    (pin "1" (uuid 83f6ce3c-87c0-4059-8fb2-0df147ca9ea7))
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/7813d57c-fa2e-4b9e-9613-f6b31d04507c"
@@ -6982,7 +6993,7 @@
     )
   )
 
-  (symbol (lib_id "Others:SolderJumper_2_Bridged") (at 283.21 195.58 0) (unit 1)
+  (symbol (lib_id "Others:SolderBridge_2_Bridged") (at 283.21 195.58 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 51745247-caf5-4b76-b907-720fbd4668ba)
     (property "Reference" "SB2_HD" (at 278.13 194.31 0)
@@ -7289,7 +7300,7 @@
     )
   )
 
-  (symbol (lib_id "Others:SolderJumper_2_Bridged") (at 283.21 191.77 0) (unit 1)
+  (symbol (lib_id "Others:SolderBridge_2_Bridged") (at 283.21 191.77 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 6169230d-7bec-4be6-b8dd-9b558424a878)
     (property "Reference" "SB1_HD" (at 281.305 189.865 0)
@@ -7315,7 +7326,7 @@
     )
   )
 
-  (symbol (lib_id "Others:SolderJumper_2_Open") (at 264.16 261.62 0) (unit 1)
+  (symbol (lib_id "Others:SolderBridge_2_Open") (at 264.16 261.62 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 6222cb78-8c90-469c-95d4-0775185103e4)
     (property "Reference" "SB2_RS485" (at 273.05 262.89 0)
@@ -7478,7 +7489,7 @@
     (property "Datasheet" "" (at 217.17 247.65 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "" (uuid 415fd8ed-c36f-4b3d-805a-985785509f9d))
+    (pin "1" (uuid e5471519-fcb7-4af2-9ac9-0f0a8a638734))
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
@@ -7875,7 +7886,7 @@
     (property "Datasheet" "" (at 217.17 273.05 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "" (uuid 6edb1ad0-902f-43f1-9d4d-0745cd4a599e))
+    (pin "1" (uuid 7fe5c397-f7a8-4252-a61e-2dc667039239))
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
@@ -7900,7 +7911,10 @@
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 330.2 140.335 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
-    (property "Datasheet" "" (at 320.675 143.51 0)
+    (property "Datasheet" "https://www.mouser.dk/datasheet/2/427/mcxhp-1761971.pdf" (at 320.675 143.51 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Ref Mouser" "594-MCU0805PD4999DP5 " (at 327.66 137.16 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid 49777910-ffc7-4967-b66b-2f2cb2d6d3d1))
@@ -7917,10 +7931,10 @@
   (symbol (lib_id "Passive:R_10Ohms") (at 229.87 259.08 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 89dfc3d3-0dc6-47c5-ac52-7cfeaad0ee20)
-    (property "Reference" "R22" (at 226.06 257.175 0)
+    (property "Reference" "R22" (at 226.06 255.27 0)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Value" "10" (at 226.06 255.27 0)
+    (property "Value" "10" (at 226.06 257.175 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 225.425 254 0)
@@ -8164,7 +8178,7 @@
     )
   )
 
-  (symbol (lib_id "Others:SolderJumper_2_Open") (at 264.16 259.08 0) (unit 1)
+  (symbol (lib_id "Others:SolderBridge_2_Open") (at 264.16 259.08 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid a0fc305b-0bf9-4c54-bb3b-471c5008cc50)
     (property "Reference" "SB1_RS485" (at 273.05 257.81 0)
@@ -8813,7 +8827,7 @@
     (property "Datasheet" "" (at 222.25 187.96 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "" (uuid 4c2c19d5-2878-45a9-bc5a-b23dd400b24f))
+    (pin "1" (uuid 9409ffda-ccca-4e9a-94e7-c0cba866f03d))
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
@@ -8866,7 +8880,7 @@
     (property "Datasheet" "" (at 294.005 199.39 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "" (uuid 00f12543-6145-4b69-9015-3545b9638b31))
+    (pin "1" (uuid 72a77721-0d25-4e4a-9672-f226ebc83c2f))
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/7813d57c-fa2e-4b9e-9613-f6b31d04507c"
@@ -8960,7 +8974,10 @@
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 320.04 104.775 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
-    (property "Datasheet" "" (at 310.515 107.95 0)
+    (property "Datasheet" "https://www.mouser.dk/datasheet/2/427/mcxhp-1761971.pdf" (at 310.515 107.95 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Ref Mouser" "594-MCU0805PD4999DP5 " (at 317.5 101.6 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid 84cb889c-c945-4c9b-9f82-07173771d1fd))
@@ -9234,7 +9251,7 @@
     (property "Datasheet" "" (at 294.005 193.675 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "" (uuid 100be17f-d098-46ac-8a41-9871ba51f6ef))
+    (pin "1" (uuid 9fc45fca-990e-45ed-b551-4baa42ea7d61))
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/7813d57c-fa2e-4b9e-9613-f6b31d04507c"
@@ -9282,7 +9299,10 @@
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 330.2 130.175 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
-    (property "Datasheet" "" (at 320.675 133.35 0)
+    (property "Datasheet" "https://www.mouser.dk/datasheet/2/427/mcxhp-1761971.pdf" (at 320.675 133.35 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Ref Mouser" "594-MCU0805PD4999DP5 " (at 327.66 127 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid 3a454712-8522-42f4-bcf7-cfa5299112ec))

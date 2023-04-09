@@ -305,7 +305,7 @@
       )
     )
     (symbol "+Vout_fuse_1_1"
-      (pin power_out line (at 0 0 90) (length 0) hide
+      (pin power_in line (at 0 0 90) (length 0) hide
         (name "+Vout_fuse" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
@@ -421,7 +421,7 @@
       )
     )
     (symbol "GND_1_1"
-      (pin power_out line (at 0 0 270) (length 0) hide
+      (pin power_in line (at 0 0 270) (length 0) hide
         (name "GND" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
@@ -543,7 +543,7 @@
       )
     )
     (symbol "GND_iso_1_1"
-      (pin power_out line (at 0 0 270) (length 0) hide
+      (pin power_in line (at 0 0 270) (length 0) hide
         (name "GND_iso" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
@@ -594,7 +594,7 @@
         (name "SW" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
-      (pin passive line (at -5.08 -2.54 0) (length 5.08)
+      (pin power_in line (at -5.08 -2.54 0) (length 5.08)
         (name "VIN" (effects (font (size 1.27 1.27))))
         (number "2" (effects (font (size 1.27 1.27))))
       )
@@ -610,7 +610,7 @@
         (name "RUN" (effects (font (size 1.27 1.27))))
         (number "5" (effects (font (size 1.27 1.27))))
       )
-      (pin passive line (at 30.48 -6.35 180) (length 5.08)
+      (pin power_out line (at 30.48 -6.35 180) (length 5.08)
         (name "VOUT/VFB" (effects (font (size 1.27 1.27))))
         (number "6" (effects (font (size 1.27 1.27))))
       )
@@ -862,7 +862,7 @@
         (stroke (width 0.41) (type default))
         (fill (type background))
       )
-      (pin power_out line (at -12.7 -5.08 0) (length 5.08)
+      (pin power_in line (at -12.7 -5.08 0) (length 5.08)
         (name "GND" (effects (font (size 1.016 1.016))))
         (number "1" (effects (font (size 1.016 1.016))))
       )
@@ -917,11 +917,11 @@
         (name "+VIN(VCC)" (effects (font (size 1.016 1.016))))
         (number "16" (effects (font (size 1.016 1.016))))
       )
-      (pin no_connect line (at 20.32 0 180) (length 5.08)
+      (pin no_connect line (at 20.32 -1.27 180) (length 5.08)
         (name "NC" (effects (font (size 1.016 1.016))))
         (number "7" (effects (font (size 1.016 1.016))))
       )
-      (pin no_connect line (at 20.32 0 180) (length 5.08)
+      (pin no_connect line (at 20.32 1.27 180) (length 5.08)
         (name "NC" (effects (font (size 1.016 1.016))))
         (number "8" (effects (font (size 1.016 1.016))))
       )
