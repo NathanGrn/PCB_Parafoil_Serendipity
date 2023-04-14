@@ -1167,6 +1167,9 @@
   (junction (at 132.08 201.93) (diameter 0) (color 0 0 0 0)
     (uuid 011da213-9af5-40b8-af81-95ad913620a9)
   )
+  (junction (at 239.395 51.435) (diameter 0) (color 0 0 0 0)
+    (uuid 02a184df-70b6-4d0d-955f-9d604560b81e)
+  )
   (junction (at 128.27 226.06) (diameter 0) (color 0 0 0 0)
     (uuid 07edf5dd-6a1f-4be3-a3bc-104e2ca46f95)
   )
@@ -1211,9 +1214,6 @@
   )
   (junction (at 234.315 51.435) (diameter 0) (color 0 0 0 0)
     (uuid 49a5934f-26c0-4138-aebd-41cb2f292e28)
-  )
-  (junction (at 241.3 51.435) (diameter 0) (color 0 0 0 0)
-    (uuid 5af9fdfe-af5e-4eb3-b502-1bd215d1a967)
   )
   (junction (at 234.315 61.595) (diameter 0) (color 0 0 0 0)
     (uuid 5c1b6d53-986a-4484-92db-df3aa29ad13f)
@@ -1263,9 +1263,6 @@
   (junction (at 351.79 36.83) (diameter 0) (color 0 0 0 0)
     (uuid 886588a7-b5cd-4fde-9f47-625745cc813c)
   )
-  (junction (at 241.3 61.595) (diameter 0) (color 0 0 0 0)
-    (uuid 8bae4586-9fdd-43a4-947d-7e2df86cca3d)
-  )
   (junction (at 95.25 71.12) (diameter 0) (color 0 0 0 0)
     (uuid 93165f35-2c9f-4632-8c6c-8102ec0c495a)
   )
@@ -1313,6 +1310,9 @@
   )
   (junction (at 106.68 180.34) (diameter 0) (color 0 0 0 0)
     (uuid f21a43db-3b6d-47c3-a9f2-6213a3a858de)
+  )
+  (junction (at 239.395 61.595) (diameter 0) (color 0 0 0 0)
+    (uuid f5c4b78e-c104-43f3-884e-c82423cb6c24)
   )
   (junction (at 229.87 208.28) (diameter 0) (color 0 0 0 0)
     (uuid fb260fa4-56f9-4f2a-a6f6-7a19bba27de5)
@@ -1522,7 +1522,7 @@
     (stroke (width 0) (type default))
     (uuid 106bef51-0a79-44db-9b7f-87234f851152)
   )
-  (wire (pts (xy 356.87 69.85) (xy 383.54 69.85))
+  (wire (pts (xy 356.87 69.85) (xy 384.175 69.85))
     (stroke (width 0) (type default))
     (uuid 11f4147e-4bd3-44b1-9a70-49d621f79cf4)
   )
@@ -1530,7 +1530,11 @@
     (stroke (width 0) (type default))
     (uuid 13588ca7-460f-4f4d-8073-5a6dca9a8191)
   )
-  (wire (pts (xy 386.08 63.5) (xy 356.87 63.5))
+  (wire (pts (xy 239.395 61.595) (xy 246.38 61.595))
+    (stroke (width 0) (type default))
+    (uuid 145d5f00-c366-400d-849c-73b888ab6a0d)
+  )
+  (wire (pts (xy 386.715 63.5) (xy 356.87 63.5))
     (stroke (width 0) (type default))
     (uuid 150ac0d6-eaa2-423e-89d0-f29ba63adc5f)
   )
@@ -1559,7 +1563,7 @@
     (stroke (width 0) (type default))
     (uuid 188f3967-843a-451f-9968-d011da2a86c9)
   )
-  (wire (pts (xy 383.54 132.08) (xy 383.54 69.85))
+  (wire (pts (xy 384.175 132.08) (xy 384.175 69.85))
     (stroke (width 0) (type default))
     (uuid 19c44195-d422-498d-a3fd-99db36c7a92e)
   )
@@ -1655,7 +1659,7 @@
     (uuid 2ba4efe6-4729-4a5f-8287-8490bd4035c2)
   )
 
-  (wire (pts (xy 381 85.09) (xy 381 128.27))
+  (wire (pts (xy 381.635 85.09) (xy 381.635 128.27))
     (stroke (width 0) (type default))
     (uuid 2be24c5f-3e02-4004-a494-8bbe8dc3bdad)
   )
@@ -1698,7 +1702,7 @@
     (stroke (width 0) (type default))
     (uuid 32c6f8bf-c2a7-42c1-bf04-c82a594b616d)
   )
-  (wire (pts (xy 285.75 128.27) (xy 381 128.27))
+  (wire (pts (xy 285.75 128.27) (xy 381.635 128.27))
     (stroke (width 0) (type default))
     (uuid 32f826fe-f0ae-4c06-aec2-ec8da2e8a6f4)
   )
@@ -1728,7 +1732,7 @@
     (uuid 39e66676-8812-4035-972c-a4f0a3495620)
   )
 
-  (wire (pts (xy 128.27 173.99) (xy 386.08 173.99))
+  (wire (pts (xy 128.27 173.99) (xy 386.715 173.99))
     (stroke (width 0) (type default))
     (uuid 3c0e7387-6ce5-4556-a167-4c584a849b31)
   )
@@ -1816,10 +1820,6 @@
     (stroke (width 0) (type default))
     (uuid 4a3f9faa-1a82-4836-93aa-52254e633f08)
   )
-  (wire (pts (xy 241.3 51.435) (xy 243.84 51.435))
-    (stroke (width 0) (type default))
-    (uuid 4b0b8a8e-e5e8-4e54-b569-e0814f197c48)
-  )
   (wire (pts (xy 351.79 106.68) (xy 351.79 109.22))
     (stroke (width 0) (type default))
     (uuid 4b405981-9d77-4b91-b53c-5b7a2eb4344d)
@@ -1870,7 +1870,7 @@
     (uuid 50cb5a4c-8d22-4276-808b-932ba1136d88)
   )
 
-  (wire (pts (xy 241.3 60.325) (xy 241.3 61.595))
+  (wire (pts (xy 239.395 60.325) (xy 239.395 61.595))
     (stroke (width 0) (type default))
     (uuid 50d1d75a-2628-4d5e-aedf-5e300fe98d17)
   )
@@ -2013,6 +2013,10 @@
     (uuid 6be172f3-b57b-4419-9fc0-2a59bf2380ab)
   )
 
+  (wire (pts (xy 239.395 51.435) (xy 243.84 51.435))
+    (stroke (width 0) (type default))
+    (uuid 6ce00294-b5b2-4ff6-b3b2-14c1b5fd4c4e)
+  )
   (wire (pts (xy 339.09 36.83) (xy 339.09 41.275))
     (stroke (width 0) (type default))
     (uuid 6e14c367-248a-4510-8116-29eb16bad379)
@@ -2079,7 +2083,7 @@
     (stroke (width 0) (type default))
     (uuid 78705910-f900-4ff5-884f-188cc9838161)
   )
-  (wire (pts (xy 386.08 63.5) (xy 386.08 173.99))
+  (wire (pts (xy 386.715 63.5) (xy 386.715 173.99))
     (stroke (width 0) (type default))
     (uuid 7942d95c-8691-41df-b89d-777563708e0d)
   )
@@ -2133,7 +2137,7 @@
     (stroke (width 0) (type default))
     (uuid 8783f290-1cf3-4ccc-a46f-f25aa3f240e0)
   )
-  (wire (pts (xy 241.3 52.705) (xy 241.3 51.435))
+  (wire (pts (xy 239.395 52.705) (xy 239.395 51.435))
     (stroke (width 0) (type default))
     (uuid 87a67b81-de11-46ed-acc9-b551229335bc)
   )
@@ -2195,10 +2199,6 @@
     (uuid 930762c3-b2ac-45c2-83cf-afc9bcfae2fc)
   )
 
-  (wire (pts (xy 241.3 61.595) (xy 246.38 61.595))
-    (stroke (width 0) (type default))
-    (uuid 9547f4fd-ff17-40cb-acb1-9236e5321754)
-  )
   (wire (pts (xy 139.065 57.15) (xy 142.875 57.15))
     (stroke (width 0) (type default))
     (uuid 95edf651-0949-4b61-8437-9f56210644ed)
@@ -2380,7 +2380,7 @@
     (stroke (width 0) (type default))
     (uuid b9d3a0a6-7171-4e70-a8ca-f319a336eab2)
   )
-  (wire (pts (xy 234.315 61.595) (xy 241.3 61.595))
+  (wire (pts (xy 234.315 61.595) (xy 239.395 61.595))
     (stroke (width 0) (type default))
     (uuid ba4b7f3b-066c-4de0-97d1-170c2a233522)
   )
@@ -2392,7 +2392,7 @@
     (stroke (width 0) (type default))
     (uuid be0aff3b-71f1-4a65-beae-1902290a3027)
   )
-  (wire (pts (xy 356.87 85.09) (xy 381 85.09))
+  (wire (pts (xy 356.87 85.09) (xy 381.635 85.09))
     (stroke (width 0) (type default))
     (uuid bf9b4e7b-e607-4e1a-96cf-033e10e249be)
   )
@@ -2511,7 +2511,7 @@
     (stroke (width 0) (type default))
     (uuid df4c904b-2f27-43c5-88d9-4e7b129cc4b1)
   )
-  (wire (pts (xy 234.315 51.435) (xy 241.3 51.435))
+  (wire (pts (xy 234.315 51.435) (xy 239.395 51.435))
     (stroke (width 0) (type default))
     (uuid dff9255d-90d7-41b1-b308-8f312569c5e8)
   )
@@ -2528,7 +2528,7 @@
     (stroke (width 0) (type default))
     (uuid e73ba319-5299-47e7-8086-0b900958004e)
   )
-  (wire (pts (xy 247.65 132.08) (xy 383.54 132.08))
+  (wire (pts (xy 247.65 132.08) (xy 384.175 132.08))
     (stroke (width 0) (type default))
     (uuid e85ffd7f-e2c8-477d-ac78-937be0496365)
   )
@@ -2853,6 +2853,10 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid 55716367-fb9f-425f-9a5f-f5148f3a3168)
   )
+  (label "Pi_SPI_Eth{CLK, MISO, MOSI, CS, IRQ}" (at 250.825 22.225 0) (fields_autoplaced)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 5778a679-bffd-4ea0-b624-638f8a27d783)
+  )
   (label "Pi_entrée_TOR2" (at 311.15 90.17 180) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify right bottom))
     (uuid 5a0c2bd1-a855-4bc4-b1e6-16ae3bf27ac6)
@@ -3037,10 +3041,6 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid f83519df-6334-4b08-9c07-5b8c299a4012)
   )
-  (label "Pi_SPI_Eth{CLK, MISO, MOSI, CS, IRQ}" (at 276.86 58.42 90) (fields_autoplaced)
-    (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid f928903f-aaba-4c00-a923-0d64113d3182)
-  )
   (label "Pi_SPI_Eth.CLK" (at 297.18 81.28 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid fc69e5d3-c41a-47a9-824e-a8b55e7a5c0e)
@@ -3049,7 +3049,7 @@
   (symbol (lib_id "Others:TestPoint") (at 212.09 187.96 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 0138511a-891e-4d55-91b7-d93ae072fd93)
-    (property "Reference" "TP_BOOT0" (at 213.36 190.5 0)
+    (property "Reference" "TP302" (at 213.36 190.5 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 212.09 187.96 0)
@@ -3065,25 +3065,25 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_BOOT0") (unit 1)
+          (reference "TP302") (unit 1)
         )
       )
     )
   )
 
-  (symbol (lib_id "Passive:C_0805") (at 241.3 55.245 270) (unit 1)
+  (symbol (lib_id "Passive:C_0805") (at 239.395 55.245 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 06ede876-73c7-4e93-9c10-6c3037837810)
-    (property "Reference" "C37" (at 236.22 53.975 90)
+    (property "Reference" "C106" (at 240.03 53.975 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Value" "100nF" (at 244.475 53.34 0)
+    (property "Value" "100nF" (at 240.03 59.055 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 232.41 56.515 0)
+    (property "Footprint" "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 230.505 56.515 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
-    (property "Datasheet" "" (at 226.695 60.325 0)
+    (property "Datasheet" "" (at 224.79 60.325 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid 420e5f69-c151-4f78-9e63-101eaf14b2e7))
@@ -3091,7 +3091,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C37") (unit 1)
+          (reference "C106") (unit 1)
         )
       )
     )
@@ -3100,7 +3100,7 @@
   (symbol (lib_id "Power:GND_iso") (at 101.6 53.34 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 0d93eeed-6f63-499c-8e9b-5ddaf461b57b)
-    (property "Reference" "#PWR_GND_ISO032" (at 106.68 53.34 0)
+    (property "Reference" "#PWR_GND_ISO0126" (at 106.68 53.34 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 104.14 53.34 90)
@@ -3116,7 +3116,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO032") (unit 1)
+          (reference "#PWR_GND_ISO0126") (unit 1)
         )
       )
     )
@@ -3125,7 +3125,7 @@
   (symbol (lib_id "Power:GND_iso") (at 142.875 58.42 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 10af0175-eda8-4712-a8b8-6e029b0cef7e)
-    (property "Reference" "#PWR_GND_ISO035" (at 142.875 63.5 0)
+    (property "Reference" "#PWR_GND_ISO0127" (at 142.875 63.5 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 142.5575 62.23 0)
@@ -3141,7 +3141,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO035") (unit 1)
+          (reference "#PWR_GND_ISO0127") (unit 1)
         )
       )
     )
@@ -3150,7 +3150,7 @@
   (symbol (lib_id "Power:GND_iso") (at 227.33 135.89 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 11d27a99-346a-483e-b125-82ae25582010)
-    (property "Reference" "#PWR_GND_ISO043" (at 222.25 135.89 0)
+    (property "Reference" "#PWR_GND_ISO0116" (at 222.25 135.89 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 220.98 135.89 90)
@@ -3166,7 +3166,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO043") (unit 1)
+          (reference "#PWR_GND_ISO0116") (unit 1)
         )
       )
     )
@@ -3175,7 +3175,7 @@
   (symbol (lib_id "Passive:C_0805") (at 355.6 36.83 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 13c7f7f4-8378-4a23-ab18-b600f3317d65)
-    (property "Reference" "C25" (at 354.965 33.655 0)
+    (property "Reference" "C102" (at 354.33 33.655 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "4.7uF" (at 354.33 40.64 0)
@@ -3192,7 +3192,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C25") (unit 1)
+          (reference "C102") (unit 1)
         )
       )
     )
@@ -3201,7 +3201,7 @@
   (symbol (lib_id "Power:GND_iso") (at 124.46 201.93 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 15766e2c-a5a6-4ce1-a514-0ff8a663731d)
-    (property "Reference" "#PWR_GND_ISO019" (at 119.38 201.93 0)
+    (property "Reference" "#PWR_GND_ISO0122" (at 119.38 201.93 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 121.92 201.93 90)
@@ -3217,7 +3217,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO019") (unit 1)
+          (reference "#PWR_GND_ISO0122") (unit 1)
         )
       )
     )
@@ -3226,10 +3226,10 @@
   (symbol (lib_id "Passive:R_0805") (at 156.845 49.53 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 1591327b-d0de-4561-ac2a-862a1083f58c)
-    (property "Reference" "R41" (at 151.765 52.07 90)
+    (property "Reference" "R204" (at 150.495 53.34 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Value" "10k" (at 151.765 54.61 90)
+    (property "Value" "10k" (at 151.765 55.245 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 151.765 53.975 0)
@@ -3243,7 +3243,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R41") (unit 1)
+          (reference "R204") (unit 1)
         )
       )
     )
@@ -3252,7 +3252,7 @@
   (symbol (lib_id "Passive:R_0805") (at 252.73 97.79 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 1ea79daa-9741-4ae0-afe0-b0004e4d0661)
-    (property "Reference" "R51" (at 251.46 93.345 90)
+    (property "Reference" "R106" (at 251.46 93.345 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "680" (at 251.46 95.25 90)
@@ -3269,7 +3269,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R51") (unit 1)
+          (reference "R106") (unit 1)
         )
       )
     )
@@ -3278,7 +3278,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 82.55 27.94 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 20d09f13-eaf8-4420-a444-6f3f50360354)
-    (property "Reference" "#PWR_3V3_ISO011" (at 82.55 21.59 0)
+    (property "Reference" "#PWR_3V3_ISO0101" (at 82.55 21.59 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 76.2 26.67 0)
@@ -3294,7 +3294,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO011") (unit 1)
+          (reference "#PWR_3V3_ISO0101") (unit 1)
         )
       )
     )
@@ -3303,7 +3303,7 @@
   (symbol (lib_id "Passive:C_0805") (at 129.54 212.09 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 27bddfd1-696a-4268-ad7d-e25268142d79)
-    (property "Reference" "C28" (at 130.175 209.55 0)
+    (property "Reference" "C303" (at 130.81 209.55 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100nF" (at 131.445 215.265 0)
@@ -3320,7 +3320,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C28") (unit 1)
+          (reference "C303") (unit 1)
         )
       )
     )
@@ -3329,7 +3329,7 @@
   (symbol (lib_id "Passive:C_0805") (at 132.08 196.85 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 28ac321d-57e3-4ce0-b8f1-ccfe7d1cfa89)
-    (property "Reference" "C26" (at 134.62 196.85 90)
+    (property "Reference" "C302" (at 134.62 196.85 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100nF" (at 134.62 199.39 90)
@@ -3346,7 +3346,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C26") (unit 1)
+          (reference "C302") (unit 1)
         )
       )
     )
@@ -3355,7 +3355,7 @@
   (symbol (lib_id "Others:TestPoint") (at 128.27 226.06 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 31bb9ad2-4b1d-4238-8e99-9900f1853dda)
-    (property "Reference" "TP_Int_TX" (at 129.54 228.6 0)
+    (property "Reference" "TP305" (at 129.54 228.6 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 128.27 226.06 0)
@@ -3371,7 +3371,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_Int_TX") (unit 1)
+          (reference "TP305") (unit 1)
         )
       )
     )
@@ -3380,7 +3380,7 @@
   (symbol (lib_id "Passive:R_0805") (at 46.99 72.39 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 321aad4e-9378-4d6e-acab-bb3e55facd1a)
-    (property "Reference" "R38" (at 48.26 74.93 90)
+    (property "Reference" "R205" (at 48.26 74.93 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "2.32k 1%" (at 48.26 78.105 90)
@@ -3397,7 +3397,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R38") (unit 1)
+          (reference "R205") (unit 1)
         )
       )
     )
@@ -3406,7 +3406,7 @@
   (symbol (lib_id "Connectors:Conn_SWD") (at 62.23 194.31 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 3425c607-5b20-467a-9cd4-cf983c2b4141)
-    (property "Reference" "SWD1" (at 60.96 186.69 0)
+    (property "Reference" "SWD3" (at 60.96 186.69 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "~" (at 62.23 201.93 0)
@@ -3426,7 +3426,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "SWD1") (unit 1)
+          (reference "SWD3") (unit 1)
         )
       )
     )
@@ -3435,10 +3435,10 @@
   (symbol (lib_id "Passive:R_0805") (at 106.68 181.61 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 34778719-721e-4ed3-95ec-2a3ca21aa0e1)
-    (property "Reference" "R19" (at 109.22 184.15 90)
+    (property "Reference" "R301" (at 110.49 184.15 90)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Value" "10k" (at 109.22 186.69 90)
+    (property "Value" "10k" (at 109.855 186.69 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 101.6 186.055 0)
@@ -3452,7 +3452,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R19") (unit 1)
+          (reference "R301") (unit 1)
         )
       )
     )
@@ -3461,7 +3461,7 @@
   (symbol (lib_id "Others:ECS-TXO-2016-33-250-TR") (at 147.32 88.265 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 350a4948-d236-45bd-8e92-01b0f09eddbe)
-    (property "Reference" "Y1" (at 121.285 84.455 0)
+    (property "Reference" "Y201" (at 121.285 84.455 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "ECS-TXO-2016-33-250-TR" (at 130.81 94.615 0)
@@ -3495,7 +3495,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "Y1") (unit 1)
+          (reference "Y201") (unit 1)
         )
       )
     )
@@ -3504,7 +3504,7 @@
   (symbol (lib_id "MCU:ENC28J60-I_SS") (at 48.26 38.1 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 369ccc96-e844-437d-83f2-30bf9a45d105)
-    (property "Reference" "U9" (at 64.77 31.75 0)
+    (property "Reference" "U2" (at 64.77 31.75 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "ENC28J60-I_SS" (at 64.77 34.29 0)
@@ -3562,7 +3562,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "U9") (unit 1)
+          (reference "U2") (unit 1)
         )
       )
     )
@@ -3571,7 +3571,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 68.58 185.42 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 38dd810d-2842-4dac-b104-e79e794791ec)
-    (property "Reference" "#PWR_3V3_ISO04" (at 68.58 179.07 0)
+    (property "Reference" "#PWR_3V3_ISO0105" (at 68.58 179.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 68.58 181.61 0)
@@ -3587,7 +3587,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO04") (unit 1)
+          (reference "#PWR_3V3_ISO0105") (unit 1)
         )
       )
     )
@@ -3596,7 +3596,7 @@
   (symbol (lib_id "Others:TestPoint") (at 229.87 201.93 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3d5f96b5-7978-44ba-a15a-c158d721382c)
-    (property "Reference" "TP_Pi_TX" (at 231.14 204.47 0)
+    (property "Reference" "TP101" (at 231.14 204.47 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 229.87 201.93 0)
@@ -3612,7 +3612,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_Pi_TX") (unit 1)
+          (reference "TP101") (unit 1)
         )
       )
     )
@@ -3621,7 +3621,7 @@
   (symbol (lib_id "Power:GND_iso") (at 360.68 110.49 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 3e22aa98-fa57-4e28-97bb-d5b6ec67c364)
-    (property "Reference" "#PWR_GND_ISO044" (at 360.68 115.57 0)
+    (property "Reference" "#PWR_GND_ISO0107" (at 360.68 115.57 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 360.68 114.3 0)
@@ -3637,7 +3637,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO044") (unit 1)
+          (reference "#PWR_GND_ISO0107") (unit 1)
         )
       )
     )
@@ -3739,7 +3739,7 @@
   (symbol (lib_id "Others:TestPoint") (at 128.27 222.25 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 425c5cd6-9554-4732-8c3d-11c28140bdeb)
-    (property "Reference" "TP_Int_RX" (at 129.54 224.79 0)
+    (property "Reference" "TP304" (at 129.54 224.79 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 128.27 222.25 0)
@@ -3755,7 +3755,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_Int_RX") (unit 1)
+          (reference "TP304") (unit 1)
         )
       )
     )
@@ -3764,7 +3764,7 @@
   (symbol (lib_id "Power:GND_iso") (at 232.41 61.595 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 43dc154c-6915-4d4d-a955-5a40cf516aff)
-    (property "Reference" "#PWR_GND_ISO024" (at 227.33 61.595 0)
+    (property "Reference" "#PWR_GND_ISO0119" (at 227.33 61.595 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 229.87 61.595 90)
@@ -3780,7 +3780,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO024") (unit 1)
+          (reference "#PWR_GND_ISO0119") (unit 1)
         )
       )
     )
@@ -3789,7 +3789,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 158.75 88.265 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 44c97179-75cb-48c2-9238-24c578a31dc2)
-    (property "Reference" "#PWR_3V3_ISO010" (at 165.1 88.265 0)
+    (property "Reference" "#PWR_3V3_ISO0102" (at 165.1 88.265 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 161.29 88.265 90)
@@ -3805,7 +3805,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO010") (unit 1)
+          (reference "#PWR_3V3_ISO0102") (unit 1)
         )
       )
     )
@@ -3814,7 +3814,7 @@
   (symbol (lib_id "Passive:C_0805") (at 95.25 68.58 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 46a79e1e-8a51-43b3-b6f6-d52c4cba8d10)
-    (property "Reference" "C44" (at 97.79 66.04 90)
+    (property "Reference" "C206" (at 97.79 66.04 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "100nF" (at 97.79 68.58 90)
@@ -3831,7 +3831,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C44") (unit 1)
+          (reference "C206") (unit 1)
         )
       )
     )
@@ -3840,7 +3840,7 @@
   (symbol (lib_id "Others:SolderBridge_3_Bridged12") (at 128.27 180.34 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 4c4c78bb-6f6e-4980-a4ba-d5a58ff55b3a)
-    (property "Reference" "SB_UART1" (at 129.54 179.07 90)
+    (property "Reference" "SB_UART2" (at 129.54 179.07 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "Bridged12" (at 129.54 181.61 90)
@@ -3858,7 +3858,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "SB_UART1") (unit 1)
+          (reference "SB_UART2") (unit 1)
         )
       )
     )
@@ -3867,7 +3867,7 @@
   (symbol (lib_id "Passive:R_0805") (at 227.33 97.79 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 51e5548b-04ad-4266-94bf-10d18656d221)
-    (property "Reference" "R49" (at 226.06 93.345 90)
+    (property "Reference" "R104" (at 226.06 93.345 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "680" (at 226.06 95.25 90)
@@ -3884,7 +3884,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R49") (unit 1)
+          (reference "R104") (unit 1)
         )
       )
     )
@@ -3893,7 +3893,7 @@
   (symbol (lib_id "Passive:R_0805") (at 214.63 97.79 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 51e842c5-c976-41aa-bf01-3ce42472c1c3)
-    (property "Reference" "R48" (at 213.36 93.345 90)
+    (property "Reference" "R103" (at 213.36 93.345 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "680" (at 213.36 95.25 90)
@@ -3910,7 +3910,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R48") (unit 1)
+          (reference "R103") (unit 1)
         )
       )
     )
@@ -3919,7 +3919,7 @@
   (symbol (lib_id "Power:GND_iso") (at 372.11 110.49 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 52022659-1f56-4b69-9714-2ec35cc487cc)
-    (property "Reference" "#PWR_GND_ISO045" (at 372.11 115.57 0)
+    (property "Reference" "#PWR_GND_ISO0108" (at 372.11 115.57 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 372.11 114.3 0)
@@ -3935,7 +3935,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO045") (unit 1)
+          (reference "#PWR_GND_ISO0108") (unit 1)
         )
       )
     )
@@ -3944,7 +3944,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 214.63 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 5237e71c-a4cf-41d6-82a9-7e61ca3b5ad0)
-    (property "Reference" "LED7" (at 212.09 83.82 90)
+    (property "Reference" "LED101" (at 212.09 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 212.09 86.36 90)
@@ -3961,7 +3961,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED7") (unit 1)
+          (reference "LED101") (unit 1)
         )
       )
     )
@@ -3970,7 +3970,7 @@
   (symbol (lib_id "Passive:C_0805") (at 152.4 92.71 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 5306ee26-25ce-4345-b593-2a99e3a6d7ad)
-    (property "Reference" "C49" (at 151.765 89.535 0)
+    (property "Reference" "C207" (at 151.13 89.535 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100nF" (at 151.13 95.885 0)
@@ -3987,7 +3987,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C49") (unit 1)
+          (reference "C207") (unit 1)
         )
       )
     )
@@ -3996,7 +3996,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 101.6 71.12 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 58520109-e7a2-417c-8b7a-6b1dc060e428)
-    (property "Reference" "#PWR_3V3_ISO07" (at 107.95 71.12 0)
+    (property "Reference" "#PWR_3V3_ISO0106" (at 107.95 71.12 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 104.14 71.12 90)
@@ -4012,7 +4012,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO07") (unit 1)
+          (reference "#PWR_3V3_ISO0106") (unit 1)
         )
       )
     )
@@ -4021,7 +4021,7 @@
   (symbol (lib_id "Passive:R_0805") (at 229.235 187.96 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 5b27c50b-7864-4ddd-b32a-c2c0430ec927)
-    (property "Reference" "R18" (at 233.045 186.055 0)
+    (property "Reference" "R302" (at 233.045 186.055 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "4k7" (at 233.045 189.865 0)
@@ -4038,7 +4038,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R18") (unit 1)
+          (reference "R302") (unit 1)
         )
       )
     )
@@ -4047,7 +4047,7 @@
   (symbol (lib_id "Power:GND_iso") (at 39.37 63.5 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 5d6be212-1bf7-41e9-bdd0-a0fd655427a3)
-    (property "Reference" "#PWR_GND_ISO029" (at 34.29 63.5 0)
+    (property "Reference" "#PWR_GND_ISO0101" (at 34.29 63.5 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 36.83 63.5 90)
@@ -4063,7 +4063,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO029") (unit 1)
+          (reference "#PWR_GND_ISO0101") (unit 1)
         )
       )
     )
@@ -4072,7 +4072,7 @@
   (symbol (lib_id "Others:SolderBridge_3_Bridged12") (at 227.965 194.945 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 600f7175-e0fb-4f4d-9ce7-a9359ac06f6c)
-    (property "Reference" "SB_UART2" (at 229.235 193.675 90)
+    (property "Reference" "SB_UART1" (at 229.235 193.675 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "Bridged12" (at 229.235 196.215 90)
@@ -4090,7 +4090,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "SB_UART2") (unit 1)
+          (reference "SB_UART1") (unit 1)
         )
       )
     )
@@ -4099,7 +4099,7 @@
   (symbol (lib_id "Others:TestPoint") (at 119.38 181.61 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no)
     (uuid 67d09954-5eb3-40a9-bc9d-446275ae6229)
-    (property "Reference" "TP_Int_TX_EN" (at 113.03 185.42 0)
+    (property "Reference" "TP303" (at 116.84 185.42 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 119.38 181.61 0)
@@ -4115,7 +4115,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_Int_TX_EN") (unit 1)
+          (reference "TP303") (unit 1)
         )
       )
     )
@@ -4124,7 +4124,7 @@
   (symbol (lib_id "Power:GND_iso") (at 214.63 80.01 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 69a06e2d-e865-4420-a76c-c4f310160d36)
-    (property "Reference" "#PWR_GND_ISO037" (at 214.63 74.93 0)
+    (property "Reference" "#PWR_GND_ISO0118" (at 214.63 74.93 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 214.63 76.2 0)
@@ -4140,7 +4140,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO037") (unit 1)
+          (reference "#PWR_GND_ISO0118") (unit 1)
         )
       )
     )
@@ -4149,7 +4149,7 @@
   (symbol (lib_id "Power:GND_iso") (at 33.02 38.1 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 6ada77b8-4b85-4282-9197-c561e4505130)
-    (property "Reference" "#PWR_GND_ISO028" (at 27.94 38.1 0)
+    (property "Reference" "#PWR_GND_ISO0102" (at 27.94 38.1 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 30.48 38.1 90)
@@ -4165,7 +4165,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO028") (unit 1)
+          (reference "#PWR_GND_ISO0102") (unit 1)
         )
       )
     )
@@ -4174,7 +4174,7 @@
   (symbol (lib_id "Passive:R_0805") (at 372.11 95.25 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 7076a445-b7dc-4020-b269-04507e136968)
-    (property "Reference" "R54" (at 373.38 97.79 90)
+    (property "Reference" "R102" (at 373.38 97.79 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "330" (at 373.38 100.33 90)
@@ -4191,7 +4191,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R54") (unit 1)
+          (reference "R102") (unit 1)
         )
       )
     )
@@ -4200,7 +4200,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 228.6 135.89 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 709a060c-03c3-4632-ac08-2609fdb96cd9)
-    (property "Reference" "LED11" (at 235.585 138.43 0)
+    (property "Reference" "LED107" (at 235.585 138.43 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Vert" (at 234.315 140.335 0)
@@ -4217,7 +4217,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED11") (unit 1)
+          (reference "LED107") (unit 1)
         )
       )
     )
@@ -4226,7 +4226,7 @@
   (symbol (lib_id "Passive:C_0805") (at 86.36 34.29 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 70ffd192-15b0-4ed2-82af-23e5d1136ddc)
-    (property "Reference" "C48" (at 92.71 31.75 90)
+    (property "Reference" "C201" (at 92.71 31.75 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "100nF" (at 95.25 34.29 90)
@@ -4243,7 +4243,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C48") (unit 1)
+          (reference "C201") (unit 1)
         )
       )
     )
@@ -4252,7 +4252,7 @@
   (symbol (lib_id "Passive:C_0805") (at 345.44 45.72 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 71770821-09b9-48ef-8bd2-64e806ad3ad9)
-    (property "Reference" "C31" (at 346.075 42.545 0)
+    (property "Reference" "C103" (at 346.075 42.545 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100nF" (at 347.345 48.895 0)
@@ -4269,7 +4269,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C31") (unit 1)
+          (reference "C103") (unit 1)
         )
       )
     )
@@ -4278,7 +4278,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 240.03 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 78d63cbc-34cb-4b98-b98b-c8ac16b158c2)
-    (property "Reference" "LED9" (at 237.49 83.82 90)
+    (property "Reference" "LED103" (at 237.49 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 237.49 86.36 90)
@@ -4295,7 +4295,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED9") (unit 1)
+          (reference "LED103") (unit 1)
         )
       )
     )
@@ -4304,7 +4304,7 @@
   (symbol (lib_id "Power:GND_iso") (at 160.655 58.42 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 7b0b24c3-c824-4957-ae9a-e2f35ac4fb5f)
-    (property "Reference" "#PWR_GND_ISO036" (at 160.655 63.5 0)
+    (property "Reference" "#PWR_GND_ISO0113" (at 160.655 63.5 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 160.3375 62.23 0)
@@ -4320,7 +4320,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO036") (unit 1)
+          (reference "#PWR_GND_ISO0113") (unit 1)
         )
       )
     )
@@ -4329,7 +4329,7 @@
   (symbol (lib_id "Power:GND_iso") (at 252.73 80.01 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 83e6f7ae-fdb2-4288-af9e-295ad28c4e71)
-    (property "Reference" "#PWR_GND_ISO042" (at 252.73 74.93 0)
+    (property "Reference" "#PWR_GND_ISO0114" (at 252.73 74.93 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 252.73 76.2 0)
@@ -4345,7 +4345,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO042") (unit 1)
+          (reference "#PWR_GND_ISO0114") (unit 1)
         )
       )
     )
@@ -4354,7 +4354,7 @@
   (symbol (lib_id "Power:GND_iso") (at 80.01 194.31 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 84a92d98-453e-4a73-9b1c-fbfa37a80368)
-    (property "Reference" "#PWR_GND_ISO023" (at 85.09 194.31 0)
+    (property "Reference" "#PWR_GND_ISO0123" (at 85.09 194.31 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 82.55 194.31 90)
@@ -4370,7 +4370,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO023") (unit 1)
+          (reference "#PWR_GND_ISO0123") (unit 1)
         )
       )
     )
@@ -4379,7 +4379,7 @@
   (symbol (lib_id "Power:GND_iso") (at 346.71 110.49 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 84dcab34-9a31-4405-aafe-9cdc5c2f9909)
-    (property "Reference" "#PWR_GND_ISO02" (at 346.71 116.84 0)
+    (property "Reference" "#PWR_GND_ISO0110" (at 346.71 116.84 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 346.075 113.665 0)
@@ -4395,7 +4395,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO02") (unit 1)
+          (reference "#PWR_GND_ISO0110") (unit 1)
         )
       )
     )
@@ -4404,7 +4404,7 @@
   (symbol (lib_id "Power:GND_iso") (at 158.75 80.01 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 86afb9a2-acbb-4106-ab85-1b91d55347d4)
-    (property "Reference" "#PWR_GND_ISO034" (at 163.83 80.01 0)
+    (property "Reference" "#PWR_GND_ISO0111" (at 163.83 80.01 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 161.29 80.01 90)
@@ -4420,7 +4420,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO034") (unit 1)
+          (reference "#PWR_GND_ISO0111") (unit 1)
         )
       )
     )
@@ -4429,7 +4429,7 @@
   (symbol (lib_id "Passive:R_0805") (at 214.63 222.25 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 88c54f2a-80ba-4071-b667-781abc8870dd)
-    (property "Reference" "R29" (at 210.82 220.98 0)
+    (property "Reference" "R304" (at 210.82 220.345 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "10k" (at 210.82 224.155 0)
@@ -4446,7 +4446,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R29") (unit 1)
+          (reference "R304") (unit 1)
         )
       )
     )
@@ -4455,7 +4455,7 @@
   (symbol (lib_id "Others:TestPoint") (at 229.87 208.28 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 8e12c31d-22cd-44f3-9438-dd5243a2c31a)
-    (property "Reference" "TP_Pi_RX" (at 231.14 210.82 0)
+    (property "Reference" "TP102" (at 231.14 210.82 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 229.87 208.28 0)
@@ -4471,7 +4471,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_Pi_RX") (unit 1)
+          (reference "TP102") (unit 1)
         )
       )
     )
@@ -4480,7 +4480,7 @@
   (symbol (lib_id "Power:GND_iso") (at 101.6 63.5 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 91987e78-5858-42e4-8aec-8ed506435402)
-    (property "Reference" "#PWR_GND_ISO031" (at 106.68 63.5 0)
+    (property "Reference" "#PWR_GND_ISO0125" (at 106.68 63.5 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 104.14 63.5 90)
@@ -4496,7 +4496,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO031") (unit 1)
+          (reference "#PWR_GND_ISO0125") (unit 1)
         )
       )
     )
@@ -4505,7 +4505,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 101.6 45.72 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 92dbc4d1-e8a1-4a41-9602-db70cce13357)
-    (property "Reference" "#PWR_3V3_ISO09" (at 107.95 45.72 0)
+    (property "Reference" "#PWR_3V3_ISO0107" (at 107.95 45.72 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 104.14 45.72 90)
@@ -4521,7 +4521,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO09") (unit 1)
+          (reference "#PWR_3V3_ISO0107") (unit 1)
         )
       )
     )
@@ -4530,7 +4530,7 @@
   (symbol (lib_id "Power:GND_iso") (at 363.22 41.275 90) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 93f94f10-3cf1-4371-83e3-2008fcf761b2)
-    (property "Reference" "#PWR_GND_ISO018" (at 368.3 41.275 0)
+    (property "Reference" "#PWR_GND_ISO0106" (at 368.3 41.275 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 369.57 41.275 90)
@@ -4546,7 +4546,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO018") (unit 1)
+          (reference "#PWR_GND_ISO0106") (unit 1)
         )
       )
     )
@@ -4555,7 +4555,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 252.73 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 9ab765b6-2920-4ab8-b316-f09fe0b55340)
-    (property "Reference" "LED10" (at 250.19 83.82 90)
+    (property "Reference" "LED104" (at 250.19 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 250.19 86.36 90)
@@ -4572,7 +4572,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED10") (unit 1)
+          (reference "LED104") (unit 1)
         )
       )
     )
@@ -4581,7 +4581,7 @@
   (symbol (lib_id "Power:GND_iso") (at 227.33 80.01 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 9fea51f8-638f-4289-bfe9-6c250b2bd1b0)
-    (property "Reference" "#PWR_GND_ISO040" (at 227.33 74.93 0)
+    (property "Reference" "#PWR_GND_ISO0117" (at 227.33 74.93 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 227.33 76.2 0)
@@ -4597,7 +4597,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO040") (unit 1)
+          (reference "#PWR_GND_ISO0117") (unit 1)
         )
       )
     )
@@ -4606,7 +4606,7 @@
   (symbol (lib_id "Passive:C_0805") (at 345.44 36.83 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid a122f5c3-dc7b-4f40-a1db-b994d134051d)
-    (property "Reference" "C24" (at 346.075 33.655 0)
+    (property "Reference" "C101" (at 346.075 33.655 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "4.7uF" (at 346.71 40.64 0)
@@ -4623,7 +4623,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C24") (unit 1)
+          (reference "C101") (unit 1)
         )
       )
     )
@@ -4632,7 +4632,7 @@
   (symbol (lib_id "Others:TestPoint") (at 125.73 207.01 0) (unit 1)
     (in_bom no) (on_board yes) (dnp no)
     (uuid a355db1f-fbe6-4715-b5bb-238e6baf49df)
-    (property "Reference" "TP_NRST" (at 127 204.47 0)
+    (property "Reference" "TP301" (at 127 204.47 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "~" (at 125.73 207.01 0)
@@ -4648,7 +4648,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "TP_NRST") (unit 1)
+          (reference "TP301") (unit 1)
         )
       )
     )
@@ -4657,7 +4657,7 @@
   (symbol (lib_id "Passive:C_0805") (at 127 196.85 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid a7a45fdc-2efb-4d2e-835a-bccdd8077a56)
-    (property "Reference" "C27" (at 121.285 196.85 90)
+    (property "Reference" "C301" (at 119.38 196.85 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "4.7uF" (at 118.745 199.39 90)
@@ -4674,7 +4674,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C27") (unit 1)
+          (reference "C301") (unit 1)
         )
       )
     )
@@ -4683,7 +4683,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 227.33 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid a7cc6dbc-3a16-4e85-a7fa-bd27acbf2cbf)
-    (property "Reference" "LED8" (at 224.79 83.82 90)
+    (property "Reference" "LED102" (at 224.79 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 224.79 86.36 90)
@@ -4700,7 +4700,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED8") (unit 1)
+          (reference "LED102") (unit 1)
         )
       )
     )
@@ -4709,10 +4709,10 @@
   (symbol (lib_id "Passive:C_0805") (at 234.315 55.245 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid aa025dcf-fddf-497c-851a-d322223fdcb9)
-    (property "Reference" "C38" (at 227.965 55.245 90)
+    (property "Reference" "C105" (at 226.695 55.245 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Value" "4.7uF" (at 226.695 57.785 90)
+    (property "Value" "4.7uF" (at 226.06 57.785 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Footprint" "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 225.425 56.515 0)
@@ -4726,7 +4726,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C38") (unit 1)
+          (reference "C105") (unit 1)
         )
       )
     )
@@ -4735,7 +4735,7 @@
   (symbol (lib_id "Passive:R_0805") (at 360.68 95.25 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid b1d4f7d3-21d9-4903-8423-e7b45551a1de)
-    (property "Reference" "R53" (at 361.95 97.79 90)
+    (property "Reference" "R101" (at 361.95 97.79 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "120" (at 361.95 100.33 90)
@@ -4752,7 +4752,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R53") (unit 1)
+          (reference "R101") (unit 1)
         )
       )
     )
@@ -4761,7 +4761,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 360.68 110.49 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid b885de7f-ddb6-4ba1-871d-803777a16d3d)
-    (property "Reference" "LED12" (at 362.585 105.41 90)
+    (property "Reference" "LED105" (at 362.585 105.41 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Bleu" (at 362.585 107.95 90)
@@ -4778,7 +4778,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED12") (unit 1)
+          (reference "LED105") (unit 1)
         )
       )
     )
@@ -4787,7 +4787,7 @@
   (symbol (lib_id "Power:GND_iso") (at 158.75 92.71 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid bc3eb1ce-bb5d-41ac-8337-42a4268ed835)
-    (property "Reference" "#PWR_GND_ISO039" (at 163.83 92.71 0)
+    (property "Reference" "#PWR_GND_ISO0112" (at 163.83 92.71 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 161.29 92.71 90)
@@ -4803,7 +4803,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO039") (unit 1)
+          (reference "#PWR_GND_ISO0112") (unit 1)
         )
       )
     )
@@ -4812,10 +4812,10 @@
   (symbol (lib_id "Passive:LED_0805") (at 142.875 57.15 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid bcf82873-5ba0-4879-8f89-132d80f0438c)
-    (property "Reference" "LED1" (at 144.78 52.07 90)
+    (property "Reference" "LED201" (at 143.51 50.8 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
-    (property "Value" "Vert" (at 144.78 54.61 90)
+    (property "Value" "Vert" (at 144.78 53.34 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Footprint" "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (at 150.495 52.705 0)
@@ -4829,7 +4829,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED1") (unit 1)
+          (reference "LED201") (unit 1)
         )
       )
     )
@@ -4838,7 +4838,7 @@
   (symbol (lib_id "Power:GND_iso") (at 321.31 110.49 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c087dc77-ed83-4ee9-9df8-3476b5ebd33b)
-    (property "Reference" "#PWR_GND_ISO01" (at 321.31 116.84 0)
+    (property "Reference" "#PWR_GND_ISO0109" (at 321.31 116.84 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 321.31 113.665 0)
@@ -4854,7 +4854,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO01") (unit 1)
+          (reference "#PWR_GND_ISO0109") (unit 1)
         )
       )
     )
@@ -4863,7 +4863,7 @@
   (symbol (lib_id "Power:GND_iso") (at 114.3 90.805 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c15f92f7-9bc3-4162-93fc-41ca015476d0)
-    (property "Reference" "#PWR_GND_ISO038" (at 109.22 90.805 0)
+    (property "Reference" "#PWR_GND_ISO0124" (at 109.22 90.805 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 111.76 90.4875 90)
@@ -4879,7 +4879,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO038") (unit 1)
+          (reference "#PWR_GND_ISO0124") (unit 1)
         )
       )
     )
@@ -4888,7 +4888,7 @@
   (symbol (lib_id "Power:GND_iso") (at 46.99 81.28 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c4564f17-90df-4230-87fb-7c20c4139fce)
-    (property "Reference" "#PWR_GND_ISO030" (at 46.99 86.36 0)
+    (property "Reference" "#PWR_GND_ISO0103" (at 46.99 86.36 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 43.18 85.09 0)
@@ -4904,7 +4904,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO030") (unit 1)
+          (reference "#PWR_GND_ISO0103") (unit 1)
         )
       )
     )
@@ -4913,7 +4913,7 @@
   (symbol (lib_id "Passive:R_0805") (at 160.655 40.64 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c94dd149-4647-412f-a87f-04889f5050d4)
-    (property "Reference" "R42" (at 161.925 43.18 90)
+    (property "Reference" "R202" (at 161.925 43.18 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "330" (at 161.925 45.72 90)
@@ -4930,7 +4930,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R42") (unit 1)
+          (reference "R202") (unit 1)
         )
       )
     )
@@ -4939,7 +4939,7 @@
   (symbol (lib_id "Passive:R_0805") (at 142.875 40.64 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c9ca02b4-18f2-4195-8c08-f172a58ab430)
-    (property "Reference" "R39" (at 144.145 43.18 90)
+    (property "Reference" "R201" (at 144.145 43.18 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "330" (at 144.145 45.72 90)
@@ -4956,7 +4956,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R39") (unit 1)
+          (reference "R201") (unit 1)
         )
       )
     )
@@ -4965,7 +4965,7 @@
   (symbol (lib_id "Passive:C_0805") (at 97.79 48.26 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ca81a0bd-632b-4251-ae5f-b3cc0ae2c2a3)
-    (property "Reference" "C47" (at 104.14 48.26 90)
+    (property "Reference" "C203" (at 105.41 48.26 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "100nF" (at 106.68 50.8 90)
@@ -4982,7 +4982,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C47") (unit 1)
+          (reference "C203") (unit 1)
         )
       )
     )
@@ -4991,7 +4991,7 @@
   (symbol (lib_id "Passive:R_0805") (at 240.03 97.79 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ce168984-7d77-4f88-9d3f-9a402237e605)
-    (property "Reference" "R50" (at 238.76 93.345 90)
+    (property "Reference" "R105" (at 238.76 93.345 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "680" (at 238.76 95.25 90)
@@ -5008,7 +5008,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R50") (unit 1)
+          (reference "R105") (unit 1)
         )
       )
     )
@@ -5017,7 +5017,7 @@
   (symbol (lib_id "Power:GND_iso") (at 106.68 190.5 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid cf360796-0aee-4c7e-ba8d-54d90767e8b5)
-    (property "Reference" "#PWR_GND_ISO021" (at 106.68 195.58 0)
+    (property "Reference" "#PWR_GND_ISO0121" (at 106.68 195.58 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 102.87 194.31 0)
@@ -5033,7 +5033,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO021") (unit 1)
+          (reference "#PWR_GND_ISO0121") (unit 1)
         )
       )
     )
@@ -5042,7 +5042,7 @@
   (symbol (lib_id "Passive:C_0805") (at 97.79 58.42 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d2ee3820-b6c3-4c0c-bc32-b98c58a00596)
-    (property "Reference" "C46" (at 100.33 55.88 90)
+    (property "Reference" "C205" (at 100.33 55.88 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "100nF" (at 100.33 58.42 90)
@@ -5059,7 +5059,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C46") (unit 1)
+          (reference "C205") (unit 1)
         )
       )
     )
@@ -5068,7 +5068,7 @@
   (symbol (lib_id "Power:GND_iso") (at 337.82 41.275 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d5d22733-0f27-462f-9619-08da10f71251)
-    (property "Reference" "#PWR_GND_ISO017" (at 332.74 41.275 0)
+    (property "Reference" "#PWR_GND_ISO0105" (at 332.74 41.275 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 331.47 41.275 90)
@@ -5084,7 +5084,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO017") (unit 1)
+          (reference "#PWR_GND_ISO0105") (unit 1)
         )
       )
     )
@@ -5093,7 +5093,7 @@
   (symbol (lib_id "Power:GND_iso") (at 86.36 27.94 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d632985d-50c7-4ecc-ab0a-fe8bb713be92)
-    (property "Reference" "#PWR_GND_ISO033" (at 86.36 22.86 0)
+    (property "Reference" "#PWR_GND_ISO0104" (at 86.36 22.86 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 88.9 26.67 0)
@@ -5109,7 +5109,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO033") (unit 1)
+          (reference "#PWR_GND_ISO0104") (unit 1)
         )
       )
     )
@@ -5118,10 +5118,10 @@
   (symbol (lib_id "Passive:C_0805") (at 355.6 45.72 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d80647e3-5813-46bd-9e53-9f5370f9c7c1)
-    (property "Reference" "C32" (at 354.965 42.545 0)
+    (property "Reference" "C104" (at 354.33 42.545 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Value" "100nF" (at 353.695 48.895 0)
+    (property "Value" "100nF" (at 354.33 48.895 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Footprint" "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 356.87 36.83 0)
@@ -5135,7 +5135,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C32") (unit 1)
+          (reference "C104") (unit 1)
         )
       )
     )
@@ -5144,7 +5144,7 @@
   (symbol (lib_id "Passive:C_0805") (at 86.995 58.42 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d8a27896-18a4-4931-9d51-30d8e713b825)
-    (property "Reference" "C45" (at 89.535 55.88 90)
+    (property "Reference" "C204" (at 89.535 55.88 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "100nF" (at 89.535 58.42 90)
@@ -5161,7 +5161,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C45") (unit 1)
+          (reference "C204") (unit 1)
         )
       )
     )
@@ -5170,7 +5170,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 101.6 60.96 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d98a46d4-ab41-4507-b594-522a45f5f1fb)
-    (property "Reference" "#PWR_3V3_ISO08" (at 107.95 60.96 0)
+    (property "Reference" "#PWR_3V3_ISO0108" (at 107.95 60.96 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 104.14 60.96 90)
@@ -5186,7 +5186,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO08") (unit 1)
+          (reference "#PWR_3V3_ISO0108") (unit 1)
         )
       )
     )
@@ -5195,7 +5195,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 232.41 51.435 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid dea65a69-a39b-44f3-accd-b497d10aa5f5)
-    (property "Reference" "#PWR_3V3_ISO05" (at 226.06 51.435 0)
+    (property "Reference" "#PWR_3V3_ISO0103" (at 226.06 51.435 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 229.87 51.435 90)
@@ -5211,7 +5211,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO05") (unit 1)
+          (reference "#PWR_3V3_ISO0103") (unit 1)
         )
       )
     )
@@ -5220,10 +5220,10 @@
   (symbol (lib_id "Passive:R_0805") (at 137.16 80.01 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e0d9ee8d-8fc1-4f25-ac8d-71daa6a506c0)
-    (property "Reference" "R43" (at 139.065 78.105 0)
+    (property "Reference" "R206" (at 138.43 78.105 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Value" "100k" (at 139.065 82.55 0)
+    (property "Value" "100k" (at 138.43 81.915 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 141.605 85.09 0)
@@ -5237,7 +5237,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R43") (unit 1)
+          (reference "R206") (unit 1)
         )
       )
     )
@@ -5246,7 +5246,7 @@
   (symbol (lib_id "Passive:R_0805") (at 245.11 135.89 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e189dfd8-6dbc-4393-9d1e-4c72b5cd9b0e)
-    (property "Reference" "R52" (at 243.205 133.985 0)
+    (property "Reference" "R107" (at 243.205 133.985 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "330" (at 243.205 137.795 0)
@@ -5263,7 +5263,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R52") (unit 1)
+          (reference "R107") (unit 1)
         )
       )
     )
@@ -5272,7 +5272,7 @@
   (symbol (lib_id "Passive:R_0805") (at 139.065 49.53 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e7baef61-ef1b-4e15-9e66-0080a89af4d2)
-    (property "Reference" "R40" (at 133.985 52.07 90)
+    (property "Reference" "R203" (at 132.715 52.07 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "10k" (at 133.985 54.61 90)
@@ -5289,7 +5289,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R40") (unit 1)
+          (reference "R203") (unit 1)
         )
       )
     )
@@ -5298,7 +5298,7 @@
   (symbol (lib_id "Passive:R_0805") (at 116.84 208.28 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid eb9271a8-f438-44c4-9784-1a2bf985106f)
-    (property "Reference" "R31" (at 120.65 206.375 0)
+    (property "Reference" "R303" (at 120.65 206.375 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "4k7" (at 120.65 210.185 0)
@@ -5315,7 +5315,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "R31") (unit 1)
+          (reference "R303") (unit 1)
         )
       )
     )
@@ -5324,7 +5324,7 @@
   (symbol (lib_id "Power:GND_iso") (at 240.03 80.01 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid eee13b71-0169-4b0b-b2a0-ad5ea8660501)
-    (property "Reference" "#PWR_GND_ISO041" (at 240.03 74.93 0)
+    (property "Reference" "#PWR_GND_ISO0115" (at 240.03 74.93 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 240.03 76.2 0)
@@ -5340,7 +5340,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO041") (unit 1)
+          (reference "#PWR_GND_ISO0115") (unit 1)
         )
       )
     )
@@ -5349,7 +5349,7 @@
   (symbol (lib_id "Power:+5V_iso") (at 350.52 33.02 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid f0b24bbe-d7b8-4569-bec9-be4725062021)
-    (property "Reference" "#PWR_5_ISO01" (at 350.52 36.83 0)
+    (property "Reference" "#PWR_5_ISO0101" (at 350.52 36.83 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V_iso" (at 350.52 29.21 0)
@@ -5365,7 +5365,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_5_ISO01") (unit 1)
+          (reference "#PWR_5_ISO0101") (unit 1)
         )
       )
     )
@@ -5374,7 +5374,7 @@
   (symbol (lib_id "Passive:C_0805") (at 43.18 38.1 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid f1f7e1d6-e720-481d-8329-56abe5a132cd)
-    (property "Reference" "C43" (at 41.91 31.75 0)
+    (property "Reference" "C202" (at 41.91 31.75 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "10uF" (at 41.91 34.29 0)
@@ -5391,7 +5391,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "C43") (unit 1)
+          (reference "C202") (unit 1)
         )
       )
     )
@@ -5400,7 +5400,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 372.11 110.49 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid f3daf392-7a57-4fea-9a05-1fd9fe7ecbe6)
-    (property "Reference" "LED13" (at 374.015 105.41 90)
+    (property "Reference" "LED106" (at 374.015 105.41 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Rouge" (at 374.015 107.95 90)
@@ -5417,7 +5417,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED13") (unit 1)
+          (reference "LED106") (unit 1)
         )
       )
     )
@@ -5426,7 +5426,7 @@
   (symbol (lib_id "Power:+3.3V_iso") (at 124.46 194.31 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid f652ef65-c37c-4031-ab73-8eb37c50e58c)
-    (property "Reference" "#PWR_3V3_ISO03" (at 118.11 194.31 0)
+    (property "Reference" "#PWR_3V3_ISO0104" (at 118.11 194.31 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+3.3V_iso" (at 121.92 194.31 90)
@@ -5442,7 +5442,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_3V3_ISO03") (unit 1)
+          (reference "#PWR_3V3_ISO0104") (unit 1)
         )
       )
     )
@@ -5451,7 +5451,7 @@
   (symbol (lib_id "Power:GND_iso") (at 121.92 212.09 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid faee5a4d-0f54-42cc-a809-3592e032e2af)
-    (property "Reference" "#PWR_GND_ISO020" (at 116.84 212.09 0)
+    (property "Reference" "#PWR_GND_ISO0120" (at 116.84 212.09 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND_iso" (at 119.38 212.09 90)
@@ -5467,7 +5467,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "#PWR_GND_ISO020") (unit 1)
+          (reference "#PWR_GND_ISO0120") (unit 1)
         )
       )
     )
@@ -5476,10 +5476,10 @@
   (symbol (lib_id "Passive:LED_0805") (at 160.655 57.15 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid fbd982a3-259b-48b5-b016-10a1c87a920b)
-    (property "Reference" "LED2" (at 162.56 52.07 90)
+    (property "Reference" "LED202" (at 161.925 50.8 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
-    (property "Value" "Orange" (at 162.56 54.61 90)
+    (property "Value" "Orange" (at 162.56 53.34 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Footprint" "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (at 168.275 52.705 0)
@@ -5493,7 +5493,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED2") (unit 1)
+          (reference "LED202") (unit 1)
         )
       )
     )
@@ -5502,7 +5502,7 @@
   (symbol (lib_id "MCU:STM32C011J6M6") (at 137.16 187.96 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ff72ef2e-3261-4a94-98cc-ad3acb4d0584)
-    (property "Reference" "U6" (at 144.78 181.61 0)
+    (property "Reference" "U3" (at 144.78 181.61 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "STM32C011J6M6" (at 151.13 184.15 0)
@@ -5540,7 +5540,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "U6") (unit 1)
+          (reference "U3") (unit 1)
         )
       )
     )
