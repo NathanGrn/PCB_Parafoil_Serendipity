@@ -3944,7 +3944,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 214.63 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 5237e71c-a4cf-41d6-82a9-7e61ca3b5ad0)
-    (property "Reference" "LED101" (at 212.09 83.82 90)
+    (property "Reference" "LED103" (at 212.09 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 212.09 86.36 90)
@@ -3961,7 +3961,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED101") (unit 1)
+          (reference "LED103") (unit 1)
         )
       )
     )
@@ -4278,7 +4278,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 240.03 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 78d63cbc-34cb-4b98-b98b-c8ac16b158c2)
-    (property "Reference" "LED103" (at 237.49 83.82 90)
+    (property "Reference" "LED105" (at 237.49 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 237.49 86.36 90)
@@ -4295,7 +4295,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED103") (unit 1)
+          (reference "LED105") (unit 1)
         )
       )
     )
@@ -4555,7 +4555,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 252.73 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 9ab765b6-2920-4ab8-b316-f09fe0b55340)
-    (property "Reference" "LED104" (at 250.19 83.82 90)
+    (property "Reference" "LED106" (at 250.19 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 250.19 86.36 90)
@@ -4572,7 +4572,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED104") (unit 1)
+          (reference "LED106") (unit 1)
         )
       )
     )
@@ -4683,7 +4683,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 227.33 81.28 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid a7cc6dbc-3a16-4e85-a7fa-bd27acbf2cbf)
-    (property "Reference" "LED102" (at 224.79 83.82 90)
+    (property "Reference" "LED104" (at 224.79 83.82 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Orange" (at 224.79 86.36 90)
@@ -4700,7 +4700,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED102") (unit 1)
+          (reference "LED104") (unit 1)
         )
       )
     )
@@ -4761,7 +4761,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 360.68 110.49 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid b885de7f-ddb6-4ba1-871d-803777a16d3d)
-    (property "Reference" "LED105" (at 362.585 105.41 90)
+    (property "Reference" "LED101" (at 362.585 105.41 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Bleu" (at 362.585 107.95 90)
@@ -4778,7 +4778,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED105") (unit 1)
+          (reference "LED101") (unit 1)
         )
       )
     )
@@ -5246,7 +5246,7 @@
   (symbol (lib_id "Passive:R_0805") (at 245.11 135.89 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e189dfd8-6dbc-4393-9d1e-4c72b5cd9b0e)
-    (property "Reference" "R107" (at 243.205 133.985 0)
+    (property "Reference" "R107" (at 243.84 133.985 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "330" (at 243.205 137.795 0)
@@ -5400,7 +5400,7 @@
   (symbol (lib_id "Passive:LED_0805") (at 372.11 110.49 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid f3daf392-7a57-4fea-9a05-1fd9fe7ecbe6)
-    (property "Reference" "LED106" (at 374.015 105.41 90)
+    (property "Reference" "LED102" (at 374.015 105.41 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Rouge" (at 374.015 107.95 90)
@@ -5417,7 +5417,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d"
-          (reference "LED106") (unit 1)
+          (reference "LED102") (unit 1)
         )
       )
     )
