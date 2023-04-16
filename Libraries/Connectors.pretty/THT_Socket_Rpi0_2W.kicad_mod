@@ -21,94 +21,18 @@
     (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 36127eb6-2c7c-40ff-9f79-3bbf25179423))
   (fp_line (start -19.99 2.01) (end -4.99 2.01)
     (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 24533a45-6335-47bf-a6d2-fd3256d1d784))
-  (fp_line (start -19.59 33.31) (end -19.59 32.51)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp cb0b94ab-a735-4039-a071-7e3ebafa5a29))
-  (fp_line (start -19.54 29.56) (end -19.54 28.76)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 6bc96df9-e68b-4256-8cad-92eb386923b1))
-  (fp_line (start -19.54 29.96) (end -19.54 30.21)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 98d3035d-c0c3-4f79-b4ea-4776fbf17316))
-  (fp_line (start -19.54 30.21) (end -19.04 30.21)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 627e4cf0-ce7e-485f-936f-d4cdb8066ff8))
-  (fp_line (start -19.54 30.61) (end -19.54 30.86)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 0684a23c-5e50-46f6-b515-d016a2397245))
-  (fp_line (start -19.54 30.86) (end -18.99 30.86)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp e66bee4e-3199-4f95-9034-075fd9698ff4))
-  (fp_line (start -19.04 30.21) (end -19.04 30.61)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp bce7b2b6-ddef-4a9f-8a34-ff18be093e67))
-  (fp_line (start -19.04 30.61) (end -19.54 30.61)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp ca8fddaa-c7e0-442f-a0e6-819aafae8cdc))
-  (fp_line (start -18.99 5.01) (end -18.99 17.01)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp fe4b85a5-678e-4125-8f2d-2c83d9b97949))
-  (fp_line (start -18.99 17.01) (end -6.99 17.01)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp d3f14b90-ae71-427c-b986-887d352115e2))
-  (fp_line (start -18.99 28.76) (end -19.54 28.76)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 0a027f41-862a-4b97-b0b2-9e1222f434ec))
-  (fp_line (start -18.99 28.76) (end -18.99 31.16)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 7983c93b-5e30-4919-a319-53a8834bd79e))
-  (fp_line (start -18.99 29.56) (end -19.54 29.56)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 97e74143-cd3e-4493-9dd5-b5583e1fd573))
-  (fp_line (start -18.99 29.96) (end -19.54 29.96)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 73be4584-5150-49f7-8fe0-73b7368d362e))
-  (fp_line (start -18.99 32.51) (end -18.99 31.16)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 47e4ce7c-4c8e-41c9-958c-30bd743e20ff))
-  (fp_line (start -17.36 28.76) (end -18.99 28.76)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 3e731ba4-1b7e-4b1f-8948-0e9b5721031a))
-  (fp_line (start -17.36 29.16) (end -17.36 28.76)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp be3df70a-a133-4427-a54e-a3d4e9c09177))
-  (fp_line (start -17.36 29.16) (end -5.62 29.16)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp af1953f9-a749-4d87-b1cf-a011c86abc9c))
   (fp_line (start -15.32 -32.5) (end -23 -32.5)
     (stroke (width 0.15) (type default)) (layer "F.SilkS") (tstamp 17bc03e2-55c5-4d89-a34e-4637fd300850))
   (fp_line (start -15.32 -32.5) (end -15.320001 -34.170001)
     (stroke (width 0.15) (type default)) (layer "F.SilkS") (tstamp bc1a92e1-7a94-4453-b34c-041a2f6e4b5e))
   (fp_line (start -14.990001 -34.500001) (end -4.19 -34.5)
     (stroke (width 0.15) (type default)) (layer "F.SilkS") (tstamp 01558b07-a5d1-4014-add8-561999fd3b5f))
-  (fp_line (start -6.99 5.01) (end -18.99 5.01)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp d37d2b39-87e7-4405-8539-cd42038568aa))
-  (fp_line (start -6.99 17.01) (end -6.99 5.01)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp ea8b7e2d-e4f3-4c60-a012-ee26df9968c8))
-  (fp_line (start -5.62 28.76) (end -5.62 29.16)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 53572f9a-527e-4d35-b9bd-7181f14bb1b2))
   (fp_line (start -4.99 -12.99) (end -19.99 -12.99)
     (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp e34875c2-4fc6-47f1-81c2-5c26bcf140a7))
   (fp_line (start -4.99 2.01) (end -4.99 -12.99)
     (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp a42e8076-8e94-406e-a127-37b9945d3a1b))
-  (fp_line (start -3.99 28.76) (end -5.62 28.76)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 7cbb7350-f5c9-41cb-904d-7f1424b5492d))
-  (fp_line (start -3.99 28.76) (end -3.99 31.16)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 75750200-8cb7-46f5-b93e-92937ad2922a))
-  (fp_line (start -3.99 28.76) (end -3.44 28.76)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 571c48c9-cf3e-4f59-80ba-7d9ea8452188))
-  (fp_line (start -3.99 29.56) (end -3.44 29.56)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 7addbafa-1717-4116-baed-f0d9c0e009a3))
-  (fp_line (start -3.99 30.86) (end -3.44 30.86)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 1278be08-846c-40a1-a5b2-c206d0b9c6da))
-  (fp_line (start -3.99 31.16) (end -18.99 31.16)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 525c81bd-0724-4396-b7f7-8dd5993e6d6a))
-  (fp_line (start -3.99 31.16) (end -3.99 32.51)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp a57a7f48-66cf-43ad-9b6c-88936e2e5edc))
-  (fp_line (start -3.94 30.21) (end -3.44 30.21)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 6437af45-1231-420b-a6df-eab79e94df93))
-  (fp_line (start -3.94 30.61) (end -3.94 30.21)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 62d41b20-8c97-4f6e-b1dd-eec055326a2d))
   (fp_line (start -3.87 -34.17) (end -3.87 -32.5)
     (stroke (width 0.15) (type default)) (layer "F.SilkS") (tstamp e28c31ac-5a59-4d74-ab77-9e280b1b5c83))
-  (fp_line (start -3.44 28.76) (end -3.44 29.56)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 75a7b339-1427-4594-bf76-77c07af04ae9))
-  (fp_line (start -3.44 29.96) (end -3.99 29.96)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp a7e1dd40-1265-4bcf-886e-f57bb4b1001a))
-  (fp_line (start -3.44 30.21) (end -3.44 29.96)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 9e5435d1-56d5-4e1a-802b-e4634248374f))
-  (fp_line (start -3.44 30.61) (end -3.94 30.61)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 3a516155-849e-455c-bb1b-e112fa113b16))
-  (fp_line (start -3.44 30.86) (end -3.44 30.61)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp 80bb1305-c5e2-48e9-a69e-77521aef9037))
-  (fp_line (start -3.39 32.51) (end -19.59 32.51)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp e859d370-9f2a-4f2b-bd0e-6e50325e8312))
-  (fp_line (start -3.39 33.31) (end -19.59 33.31)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp f38b0586-d4be-4037-b2f8-6a4f592e77c7))
-  (fp_line (start -3.39 33.31) (end -3.39 32.51)
-    (stroke (width 0.25) (type solid)) (layer "F.SilkS") (tstamp a3345e98-eaff-452a-a0c9-3a9592a60c03))
   (fp_line (start -2.6 -25.46) (end -2.6 -24.13)
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp c89eb8d5-248b-4fae-aab3-a8b725796d53))
   (fp_line (start -2.6 -22.86) (end -2.6 25.46)
@@ -261,12 +185,9 @@
       00feb930-e925-48e5-b4ed-4f934a1da730
       01558b07-a5d1-4014-add8-561999fd3b5f
       029ed055-5082-4f8a-8686-25089750144a
-      0684a23c-5e50-46f6-b515-d016a2397245
       06cc05f4-f54e-4ca1-bfa9-5520911a7deb
-      0a027f41-862a-4b97-b0b2-9e1222f434ec
       0a1c6d8c-9f6c-4c54-8eba-66d88cded0b6
       10fa297c-8a3a-4cba-9a95-d61035228a64
-      1278be08-846c-40a1-a5b2-c206d0b9c6da
       1588aa39-f712-41a2-aff6-d6a42ee785e2
       15fad2ec-099f-4d8a-9383-9be250a96745
       178f73c5-d578-4cf5-8b92-870f58345337
@@ -291,25 +212,19 @@
       32d14f96-df76-4672-a242-24c9eb2d0546
       36127eb6-2c7c-40ff-9f79-3bbf25179423
       36f0fdcb-76cd-4ce6-acbc-adec856ab498
-      3a516155-849e-455c-bb1b-e112fa113b16
       3be490e9-c4ce-4bb2-bbf8-17270b1e39d6
       3c41f2e4-102f-4caa-aa40-94acf082e54a
       3dfaf198-adcd-468f-8549-14e15a5c6dd8
-      3e731ba4-1b7e-4b1f-8948-0e9b5721031a
       42e8dd6b-6647-4061-bc9a-48c83d4a35d9
       4445d1ec-011a-41cd-b3be-d19842d3946a
       47773243-d9e9-4a0a-b228-5b520e70fb7a
-      47e4ce7c-4c8e-41c9-958c-30bd743e20ff
       49e6d536-d198-40f9-ab78-85d095437d55
       4be91c5b-3b34-43f4-b3b0-20630fa37543
       4bf66f2c-f1ce-42f8-a371-5b7f3a61bef1
-      525c81bd-0724-4396-b7f7-8dd5993e6d6a
       52803871-8e88-4c52-9245-5ec7820128a6
       52bf87e1-80f7-4355-8b22-afeba81f1f41
       5344d8de-bff7-4252-9848-56988c9937f2
-      53572f9a-527e-4d35-b9bd-7181f14bb1b2
       55a4440a-95bd-4838-93a9-219ab89a82c3
-      571c48c9-cf3e-4f59-80ba-7d9ea8452188
       58584e47-fd36-4d05-b002-5755a3a10483
       593320ba-0abf-4586-94db-474aa1b1c9ed
       596f56ce-c005-4170-b7b5-5a79bc25f44d
@@ -321,15 +236,11 @@
       5eefb590-4dd0-4394-af51-71a1e942624d
       614b923b-da54-4a8c-99ea-04b2df7ca859
       61f9b1e8-71cb-4de1-ba48-c8f616b8e756
-      627e4cf0-ce7e-485f-936f-d4cdb8066ff8
-      62d41b20-8c97-4f6e-b1dd-eec055326a2d
       63662ceb-86d5-470d-9211-cbf199b4b4cf
       63ae0561-d3d9-45dc-9ec9-ff6342a64e5d
       63beaccb-8230-4a92-af15-809077e44539
-      6437af45-1231-420b-a6df-eab79e94df93
       64da9828-be58-4eac-9d52-fd93ed861b4e
       67c8ccd1-2ea2-4236-8657-1580119928b2
-      6bc96df9-e68b-4256-8cad-92eb386923b1
       6c1d12b2-8d02-4574-bc77-7e9f298c5645
       6c214c1c-d518-4291-b3f2-49973a22c66a
       6d6068b5-5b0d-4d40-bd4f-325722ff4187
@@ -337,86 +248,61 @@
       6dfacf0e-5d67-4e35-9dbd-4992ab1197b9
       70035abf-9de5-4606-bb30-a00dadb5ea2e
       733797c6-e90d-4f47-9dde-b9e4d7fec839
-      73be4584-5150-49f7-8fe0-73b7368d362e
-      75750200-8cb7-46f5-b93e-92937ad2922a
-      75a7b339-1427-4594-bf76-77c07af04ae9
-      7983c93b-5e30-4919-a319-53a8834bd79e
-      7addbafa-1717-4116-baed-f0d9c0e009a3
-      7cbb7350-f5c9-41cb-904d-7f1424b5492d
       7d15cad5-2f98-4416-929e-3b6819eea3ec
       7e9e76da-ce47-40e4-8f16-5427736e8648
-      80bb1305-c5e2-48e9-a69e-77521aef9037
       87970bf5-78d7-49d0-93da-622877166ca8
       88931ee7-d892-4c1c-98a2-bc18fa4bcb37
       8d589614-2514-41eb-8766-c6ba4c392aef
       92fc0fd7-843d-4905-a925-76c326685f8d
       9509aa2b-3f24-45b0-a2de-5795998eb8f0
       97511460-0eb6-4c20-9df2-58659e3f16c9
-      97e74143-cd3e-4493-9dd5-b5583e1fd573
       9811d83b-c459-492d-9053-9280d507463f
       98228c32-ead2-48cb-a0e2-012df3c1a376
-      98d3035d-c0c3-4f79-b4ea-4776fbf17316
       99618607-ea8f-445a-a0bb-08af0a6a6181
       996c2e43-1e23-4e4b-aa16-3c8d97119df0
       9c22e3a2-a5a7-419e-aff9-8b36929a2bdc
       9c2cb086-f80b-49eb-b98a-fffc0e9e57bd
-      9e5435d1-56d5-4e1a-802b-e4634248374f
-      a3345e98-eaff-452a-a0c9-3a9592a60c03
       a42e8076-8e94-406e-a127-37b9945d3a1b
       a4f2c0ed-ad98-460c-bea5-46073963e26d
-      a57a7f48-66cf-43ad-9b6c-88936e2e5edc
       a73e4a02-4a44-4644-9e68-9213060ba1d2
-      a7e1dd40-1265-4bcf-886e-f57bb4b1001a
       ab239a2c-a681-47e1-bd75-da5011e1a873
       ac68f411-fe61-4d85-a79a-a99fcdeeb530
       ad747e81-9286-4536-bcfa-da1ee97be606
-      af1953f9-a749-4d87-b1cf-a011c86abc9c
       b2129722-0065-491f-a06c-0f667c3cf714
       b37a50b5-b223-4288-95c6-a6a7c943ea06
       b3c05de5-d6e5-45a5-8aae-3e691efbd3a0
       b93ed48d-37ea-47b9-a1b0-0b4973feabc4
       ba2ac8cb-5cf9-44e8-845c-0ab6d18ae8b5
       bc1a92e1-7a94-4453-b34c-041a2f6e4b5e
-      bce7b2b6-ddef-4a9f-8a34-ff18be093e67
       bd47b107-f32b-4b1d-ab84-e93244c801d4
       bd9b8e02-67dc-4e95-a4b9-71a623d05c6a
       bd9e78a0-6d16-4ced-91e1-ae7b7af6508f
-      be3df70a-a133-4427-a54e-a3d4e9c09177
       c89eb8d5-248b-4fae-aab3-a8b725796d53
       c95b0e95-28ed-48e5-8358-baaaa2d8744d
       c985b040-4de1-4b35-92ac-80f00c514c66
       ca132af2-91b0-47c7-9f74-d5d23b406bd0
-      ca8fddaa-c7e0-442f-a0e6-819aafae8cdc
-      cb0b94ab-a735-4039-a071-7e3ebafa5a29
       cb5bbade-9ede-46f0-bd0d-a41931949894
       cbade927-f580-4786-ae4b-28ae62b2ec90
       cc4c00bf-bfbe-44fc-8d50-81602a1b2272
       d0fec66b-95a6-44e0-acb9-1bb8242420a2
       d2f805c3-82c6-441b-96f5-400b5758d2ce
       d343dace-b75d-4a5c-b3d3-d43a3c737221
-      d37d2b39-87e7-4405-8539-cd42038568aa
-      d3f14b90-ae71-427c-b986-887d352115e2
       d3f89ca5-9785-483a-b5d0-c844a9ba0a33
       e08688f2-3e77-49f2-8cca-28247fe6d452
       e28c31ac-5a59-4d74-ab77-9e280b1b5c83
       e34875c2-4fc6-47f1-81c2-5c26bcf140a7
       e51c0284-0d64-4068-a477-d7b662080224
-      e66bee4e-3199-4f95-9034-075fd9698ff4
       e7c6ebb0-1a90-49b4-b74c-a1f0d46b443e
-      e859d370-9f2a-4f2b-bd0e-6e50325e8312
       e9eddace-95df-4183-a52c-ac3dd242aea1
-      ea8b7e2d-e4f3-4c60-a012-ee26df9968c8
       ec74bf1e-95ca-49e9-bc64-ed3ec1fdbe75
       eda4e699-4bda-4c84-bb44-d788f678e33f
       f0ba12ba-a70e-466e-82c3-a721bea2265e
       f0da875f-d21d-406e-962a-7088e60d04b1
       f2304ea0-5ed9-4789-922e-5dda588a463c
       f2b45dbc-98a0-4410-b93e-0b34bcdfb93f
-      f38b0586-d4be-4037-b2f8-6a4f592e77c7
       f3c7e45d-44a3-44d0-bd7c-4daaf18d4a1f
       f48eb9c6-bb96-4502-9b80-6d327f87b1c9
       f5e92898-9a1b-4b9b-b20d-b5f835dfe7da
-      fe4b85a5-678e-4125-8f2d-2c83d9b97949
       fe92028f-d1fd-446c-84cf-a5e0e098640c
     )
   )
