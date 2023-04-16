@@ -226,7 +226,7 @@
   (net 129 "unconnected-(U2-NC-Pad5)")
   (net 130 "unconnected-(U2-~{RESET}-Pad10)")
   (net 131 "/PHY_OSC1")
-  (net 132 "Net-(PS10-+VIN(VCC))")
+  (net 132 "Net-(#FLG0104-pwr)")
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 0186be32-17a2-4f52-88a8-023472284f9b)
@@ -2742,7 +2742,7 @@
     (pad "1" smd rect (at -3.9 0 270) (size 2.5 6.6) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 29 "+Vin") (pinfunction "1") (pintype "passive") (tstamp 83f2469b-535c-4118-ad29-f2618d440c26))
     (pad "2" smd rect (at 3.9 0 270) (size 2.5 6.6) (layers "F.Cu" "F.Paste" "F.Mask")
-      (net 132 "Net-(PS10-+VIN(VCC))") (pinfunction "2") (pintype "passive") (tstamp d2a1517e-55e7-4af2-a57c-5ea50de8d83b))
+      (net 132 "Net-(#FLG0104-pwr)") (pinfunction "2") (pintype "passive") (tstamp d2a1517e-55e7-4af2-a57c-5ea50de8d83b))
     (model "${KIPRJMOD}/Libraries/3D_SHAPES/Power/MF-GSMF300_36X-2.stp"
       (offset (xyz 0 0 1.649999951))
       (scale (xyz 1 1 1))
@@ -5509,7 +5509,7 @@
     (pad "10" thru_hole circle (at 6.35 -5.08 270) (size 1.15 1.15) (drill 0.75) (layers "*.Cu" "*.Mask")
       (net 5 "GND_iso") (pinfunction "-VOUT") (pintype "power_out") (tstamp d898c921-e948-41f3-9682-a31bfa6ac0ce))
     (pad "16" thru_hole circle (at -8.89 -5.08 270) (size 1.15 1.15) (drill 0.75) (layers "*.Cu" "*.Mask")
-      (net 132 "Net-(PS10-+VIN(VCC))") (pinfunction "+VIN(VCC)") (pintype "power_in") (tstamp 47646139-9cb4-4fe8-a693-ed56661c1baa))
+      (net 132 "Net-(#FLG0104-pwr)") (pinfunction "+VIN(VCC)") (pintype "power_in") (tstamp 47646139-9cb4-4fe8-a693-ed56661c1baa))
     (model "${KIPRJMOD}/Libraries/3D_SHAPES/Power/tel10wi_3d_drawing.stp"
       (offset (xyz -0.12 24.1 -2.2))
       (scale (xyz 1 1 1))
