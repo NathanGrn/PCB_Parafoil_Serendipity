@@ -230,7 +230,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 012889d7-326d-4969-b6f9-e31096e67824)
-    (at 163.195 142.6425 -90)
+    (at 93.195 142.6425 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -283,7 +283,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 0186be32-17a2-4f52-88a8-023472284f9b)
-    (at 172.085 87.63 -90)
+    (at 102.085 87.63 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -336,7 +336,7 @@
 
   (footprint "MCU:SOP65P780X200-28N" (layer "F.Cu")
     (tstamp 0389f2ac-2227-49a6-a31b-31f6c120a140)
-    (at 189.865 134.8525 180)
+    (at 119.865 134.8525 180)
     (descr "28-Lead Plastic Shrink Small Outline (SS) - 5.30 mm Body [SSOP]")
     (tags "Integrated Circuit")
     (property "Height" "2")
@@ -454,7 +454,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 03fab5ee-9666-4a26-9770-05d636779134)
-    (at 133.245 143.51)
+    (at 63.245 143.51)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -511,7 +511,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 066420e4-d48b-4c39-94d1-b016926dab7c)
-    (at 109.14 145.415)
+    (at 39.14 145.415)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -568,7 +568,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 074466f2-ac70-4983-9977-e21500135f0e)
-    (at 196.215 140.5675 -90)
+    (at 126.215 140.5675 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -621,7 +621,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 0a471711-c497-47bf-8f6f-56719647de33)
-    (at 121.285 66.675 180)
+    (at 51.285 66.675 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -678,7 +678,7 @@
 
   (footprint "Others:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp 0d38d100-f69f-499e-9729-b74e9e366543)
-    (at 133.985 76.835 90)
+    (at 63.985 76.835 90)
     (descr "SMD Solder 3-pad Jumper, 1x1.5mm rounded Pads, 0.3mm gap, pads 1-2 bridged with 1 copper strip")
     (tags "net tie solder jumper bridged")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -771,7 +771,7 @@
 
   (footprint "Passive:CAPAE830X1050N" (layer "F.Cu")
     (tstamp 0e933af6-9215-42ae-a5d6-9ecda7418446)
-    (at 147.955 57.15 90)
+    (at 77.955 57.15 90)
     (descr "10.5-*8.3")
     (tags "Capacitor Polarised")
     (property "Height" "10.5")
@@ -833,7 +833,7 @@
 
   (footprint "Connectors:THT_Socket_Rpi0_2W" (layer "F.Cu")
     (tstamp 0f09593c-ef09-4b69-9f5e-b572823632e3)
-    (at 139.13 137.23 -90)
+    (at 69.13 137.23 -90)
     (descr "THT socket for Raspberry pi zero 2W")
     (tags "Through hole socket strip THT 2x20 2.54mm double row, raspberry, rpi02w")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -1350,7 +1350,7 @@
 
   (footprint "Power:TSR-0.5-2433" (layer "F.Cu")
     (tstamp 104cce73-a89f-4628-a6d2-8ff64bf40104)
-    (at 150.53 71.66 180)
+    (at 80.53 71.66 180)
     (descr "TSR-0.5-2433")
     (tags "Power Supply")
     (property "Height" "")
@@ -1408,7 +1408,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 1499d85c-c6c7-4569-9f2e-b4de88116947)
-    (at 153.035 123.19)
+    (at 83.035 123.19)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -1461,7 +1461,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 15076e0f-3b94-436c-b28b-9940fc2b34a2)
-    (at 127 87.265 -90)
+    (at 57 87.265 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -1514,7 +1514,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 151328f5-9252-4924-b1cb-ff7a1f59a912)
-    (at 193.3 127.1625 90)
+    (at 123.3 127.1625 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -1567,7 +1567,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 16aec7e5-9fe5-43b2-9213-db668dbf2b56)
-    (at 177.1775 84.455 180)
+    (at 107.1775 84.455 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -1620,7 +1620,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 16bdfc7a-29e4-4c1a-b7cd-e4a3473a0f2b)
-    (at 102.87 114.935)
+    (at 32.87 114.935)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -1651,7 +1651,7 @@
 
   (footprint "Isolation:TCMT4106" (layer "F.Cu")
     (tstamp 171dad1c-df55-4fce-8403-710b214f7f54)
-    (at 157.48 98.425 90)
+    (at 87.48 98.425 90)
     (descr "16-Lead Plastic Small Outline http://www.vishay.com/docs/49633/sg2098.pdf")
     (tags "SOP 1.27")
     (property "Ref Mouser" "78-TCMT4106")
@@ -1736,7 +1736,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 191fff74-68e6-4ebf-870c-35d88b068eac)
-    (at 153.035 120.65)
+    (at 83.035 120.65)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -1789,7 +1789,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 1a6741e6-45f0-4b1a-a718-3c2ea1453526)
-    (at 108.585 86.36 90)
+    (at 38.585 86.36 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "N° Mouser" "279-CRGP0805F10R")
@@ -1843,7 +1843,7 @@
 
   (footprint "Others:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp 1aee3334-daff-4a0d-a6a1-b8e0a2a8d5b1)
-    (at 131.445 87.265 90)
+    (at 61.445 87.265 90)
     (descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
     (tags "net tie solder jumper bridged")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -1928,7 +1928,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 1fbc7c39-47a3-4e8f-a6e7-45ef68912995)
-    (at 139.23 145.28)
+    (at 69.23 145.28)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -1981,7 +1981,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 21ac986f-8e47-4c49-a263-efc1a2aedb93)
-    (at 133.245 145.415)
+    (at 63.245 145.415)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -2034,7 +2034,7 @@
 
   (footprint "Others:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp 24438a46-5a71-4e7c-9c3d-aaf74b453490)
-    (at 108.585 97.79 -90)
+    (at 38.585 97.79 -90)
     (descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
     (tags "solder jumper open")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2109,7 +2109,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 2576aa1a-a8a9-4818-a23e-0f565afe9ddd)
-    (at 130.175 92.075 -90)
+    (at 60.175 92.075 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2162,7 +2162,7 @@
 
   (footprint "Connectors:PinHeader_I2C" (layer "F.Cu")
     (tstamp 25c0ae21-9c7c-4655-8d25-12e05234a1c5)
-    (at 158.125 146.685 90)
+    (at 88.125 146.685 90)
     (descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
     (tags "Through hole pin header THT 1x04 2.54mm single row")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -2238,7 +2238,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 285af2fd-7d7a-48a9-a69e-5a01371d3f7b)
-    (at 111.125 86.36 90)
+    (at 41.125 86.36 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "N° Mouser" "279-CRGP0805F10R")
@@ -2292,7 +2292,7 @@
 
   (footprint "Connectors:SubD15_Parafoil" (layer "F.Cu")
     (tstamp 28e4ee76-8179-4cfc-8247-22b11995862f)
-    (at 125.986 58.42 180)
+    (at 55.986 58.42 180)
     (descr "SubD15 Connector")
     (tags "15-pin D-Sub connector horizontal angled 90deg THT female pitch 2.29x1.98mm pin-PCB-offset 8.35mm mounting-holes-distance 25mm mounting-hole-offset 25mm")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2428,7 +2428,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 2d88ad84-25e5-468f-8cd6-a331a7f5ee28)
-    (at 168.125 123.5925 -90)
+    (at 98.125 123.5925 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -2481,7 +2481,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 2e6cd194-5a91-4323-8cc4-c1eeb9524282)
-    (at 117.475 71.12)
+    (at 47.475 71.12)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2534,7 +2534,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 2f82d0ee-f439-41d1-b44d-47029ecd6b4a)
-    (at 128.27 118.745 -90)
+    (at 58.27 118.745 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2587,7 +2587,7 @@
 
   (footprint "Passive:SOT95P230X117-3N" (layer "F.Cu")
     (tstamp 3021c8cf-c840-4653-804a-c14eafd4e27a)
-    (at 128.905 67.945 90)
+    (at 58.905 67.945 90)
     (descr "sot-23-sm")
     (tags "Diode")
     (property "Height" "1.17")
@@ -2655,7 +2655,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 34c4251b-ebe0-4379-9584-983a193bf2c9)
-    (at 109.855 83.185)
+    (at 39.855 83.185)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2708,7 +2708,7 @@
 
   (footprint "Others:ECSTXO201633250TR" (layer "F.Cu")
     (tstamp 3803d587-afb4-4f70-8335-013c5374124a)
-    (at 181.87 135.1475 -90)
+    (at 111.87 135.1475 -90)
     (descr "ECS-TXO-2016-33-250-TR-2")
     (tags "Crystal or Oscillator")
     (property "Height" "0.8")
@@ -2774,7 +2774,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 3f9c1e7c-6add-483b-8ccf-8c292c7559a9)
-    (at 164.8675 84.455 180)
+    (at 94.8675 84.455 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2827,7 +2827,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 416b0db0-425f-45a2-8a76-4aee3ba8b0b1)
-    (at 107.585 75.565 180)
+    (at 37.585 75.565 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -2880,7 +2880,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 42ff507f-092a-4235-b87f-21995e84b7ea)
-    (at 153.035 105.045 -90)
+    (at 83.035 105.045 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -2933,7 +2933,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 435edfbf-9976-40b4-a0a0-db9f52a7287f)
-    (at 116.205 131.445 180)
+    (at 46.205 131.445 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -2986,7 +2986,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 487c2da9-7ab5-42f8-99c8-0bc083410b63)
-    (at 181.235 130.7025 90)
+    (at 111.235 130.7025 90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3039,7 +3039,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 48a9d9b2-ec16-43bc-a381-841f4055fcc4)
-    (at 102.87 103.505)
+    (at 32.87 103.505)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -3070,7 +3070,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 494efc78-3d31-4b9d-952e-34daba247cf9)
-    (at 144.145 109.854999)
+    (at 74.145 109.854999)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -3123,7 +3123,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 50be8e6d-194d-409f-a074-b9567e07befa)
-    (at 178.06 135.1475 90)
+    (at 108.06 135.1475 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3176,7 +3176,7 @@
 
   (footprint "Power:SOT95P237X112-3N" (layer "F.Cu")
     (tstamp 54010336-3a1d-4797-b15c-814ff6d52160)
-    (at 117.475 67.945 90)
+    (at 47.475 67.945 90)
     (descr "sot-23-ren5")
     (tags "MOSFET (N-Channel)")
     (property "Height" "1.12")
@@ -3244,7 +3244,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 543cf8ad-4ea8-4968-82ce-655664647f67)
-    (at 115.1 145.415)
+    (at 45.1 145.415)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3297,7 +3297,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 54600fa4-0599-4afa-bd03-ffdb22ec853a)
-    (at 116.205 104.14 180)
+    (at 46.205 104.14 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -3350,7 +3350,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 553ca3a2-c8fc-4de8-b4d5-00f7ae76ce5c)
-    (at 180.34 146.5525 90)
+    (at 110.34 146.5525 90)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3407,7 +3407,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 55776cc1-7b0f-49a8-8a16-5384bad99c21)
-    (at 111.665 75.565)
+    (at 41.665 75.565)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -3464,7 +3464,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 57aa1ede-85a9-4859-9717-bb42765e9fd8)
-    (at 127 96.885 90)
+    (at 57 96.885 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -3517,7 +3517,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 58278066-c8c1-4f18-a803-68b0a9ad3b65)
-    (at 186.315 127.125 90)
+    (at 116.315 127.125 90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3570,7 +3570,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 5b79d9f5-eeed-42f6-8d98-54724690a9a5)
-    (at 178.435 146.5525 -90)
+    (at 108.435 146.5525 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3623,7 +3623,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 5c8e44d1-b915-4021-b777-9b9059263138)
-    (at 128.905 96.885 -90)
+    (at 58.905 96.885 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -3676,7 +3676,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 5cb10d9a-842e-416b-9c1b-8f85f58b8d49)
-    (at 127.165 143.51)
+    (at 57.165 143.51)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3733,7 +3733,7 @@
 
   (footprint "Power:AHEF1000" (layer "F.Cu")
     (tstamp 5cc71f0d-d39b-48f7-9e0b-ea0b808e94db)
-    (at 147.315 68.58 180)
+    (at 77.315 68.58 180)
     (descr "AHEF1000")
     (tags "Fuse")
     (property "Arrow Part Number" "AHEF1000")
@@ -3797,7 +3797,7 @@
 
   (footprint "Power:MFGSMF30036X2" (layer "F.Cu")
     (tstamp 5d924f3f-415f-4c05-abb6-9007d8bf8b98)
-    (at 105.41 57.15 -90)
+    (at 35.41 57.15 -90)
     (descr "MF-GSMF300/36X-2")
     (tags "Fuse")
     (property "Height" "1.6")
@@ -3853,7 +3853,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 5f250235-f010-457d-bc56-373fc5798568)
-    (at 102.87 100.965)
+    (at 32.87 100.965)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -3884,7 +3884,7 @@
 
   (footprint "Others:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp 5f7b2e7c-af64-4594-a047-d2889c5f7987)
-    (at 113.03 121.285 90)
+    (at 43.03 121.285 90)
     (descr "SMD Solder 3-pad Jumper, 1x1.5mm rounded Pads, 0.3mm gap, pads 1-2 bridged with 1 copper strip")
     (tags "net tie solder jumper bridged")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -3977,7 +3977,7 @@
 
   (footprint "Passive:CAPAE830X1050N" (layer "F.Cu")
     (tstamp 6546e708-9217-4ffa-99a9-8e2497b3fff9)
-    (at 158.115 71.73 -90)
+    (at 88.115 71.73 -90)
     (descr "10.5-*8.3")
     (tags "Capacitor Polarised")
     (property "Height" "10.5")
@@ -4039,7 +4039,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 67af7138-fbb2-4e4c-b579-5faa27dfab35)
-    (at 194.945 92.075 -90)
+    (at 124.945 92.075 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4092,7 +4092,7 @@
 
   (footprint "Power:CONV_TSR_2-2450" (layer "F.Cu")
     (tstamp 69725ca1-02ad-4009-8d5f-5b8e89dd18d7)
-    (at 107.95 69.99)
+    (at 37.95 69.99)
     (descr "DC/DC 5V 2A non isolé")
     (property "MANUFACTURER" "Traco Power")
     (property "MAXIMUM_PACKAGE_HEIGHT" "10.6mm")
@@ -4152,7 +4152,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 6b38d823-10eb-4f0f-a80b-420cd99c037d)
-    (at 196.85 102.235 -90)
+    (at 126.85 102.235 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4205,7 +4205,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 6be7d212-0f83-49cb-89a6-a2fab288523d)
-    (at 196.85 106.045 90)
+    (at 126.85 106.045 90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4258,7 +4258,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 6c315e17-7d0b-41aa-92c5-da71fbb37030)
-    (at 141.605 120.65 180)
+    (at 71.605 120.65 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4311,7 +4311,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 6f2301be-ce3d-4970-9523-c982800fc0ef)
-    (at 173.745 120.015)
+    (at 103.745 120.015)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -4368,7 +4368,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 6f232ce7-5a45-4f19-925f-e012c54b9c5e)
-    (at 164.855 90.805 180)
+    (at 94.855 90.805 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4425,7 +4425,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 70715358-1fb4-491c-a591-d8f67834c12d)
-    (at 111.125 127.635 -90)
+    (at 41.125 127.635 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -4478,7 +4478,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 75b43ddb-a701-4ef0-bf9d-271208f940e8)
-    (at 158.115 105.045 -90)
+    (at 88.115 105.045 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4531,7 +4531,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 776ab4d5-cda5-4f9b-8f8f-13e8995325fe)
-    (at 113.03 127.635 -90)
+    (at 43.03 127.635 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -4584,7 +4584,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 779ca751-a541-459e-b536-2c5e938682b1)
-    (at 130.175 118.745 -90)
+    (at 60.175 118.745 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4637,7 +4637,7 @@
 
   (footprint "Connectors:PinHeader_1x04_P2.54mm_Vertical" (layer "F.Cu")
     (tstamp 79a58ced-c86d-45c8-8cbf-9fdd99456be7)
-    (at 196.85 53.34)
+    (at 126.85 53.34)
     (descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
     (tags "Through hole pin header THT 1x04 2.54mm single row")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4697,7 +4697,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 7a38b641-b2dd-4c03-8f29-911678925dc2)
-    (at 139.23 143.51)
+    (at 69.23 143.51)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -4754,7 +4754,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 808f2377-33a7-4aec-86af-1043a5780c41)
-    (at 183.515 106.045 -90)
+    (at 113.515 106.045 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Ref Mouser" "594-MCU0805PD4999DP5 ")
@@ -4808,7 +4808,7 @@
 
   (footprint "Isolation:SOIC127P1030X265-16N" (layer "F.Cu")
     (tstamp 84573708-c939-4309-a42c-6f43335c4027)
-    (at 123.825 109.22 90)
+    (at 53.825 109.22 90)
     (descr "DW0016B_")
     (tags "Integrated Circuit")
     (property "Height" "2.65")
@@ -4902,7 +4902,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 8475fe4e-814b-4358-aee7-237cf7314bad)
-    (at 180.975 120.015)
+    (at 110.975 120.015)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -4933,7 +4933,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 84841c9d-668a-4783-96eb-1af0ab62726f)
-    (at 106.045 92.075 -90)
+    (at 36.045 92.075 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -4986,7 +4986,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 853e8072-06e0-45a6-8494-c412ef0c0d36)
-    (at 102.87 64.77 180)
+    (at 32.87 64.77 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -5039,7 +5039,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 85b24895-41a4-4a9f-a905-f43095816624)
-    (at 168.9225 84.455 180)
+    (at 98.9225 84.455 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5092,7 +5092,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 876d5bf7-0a3b-4459-8d21-0cdaea9a1030)
-    (at 145.415 120.65 180)
+    (at 75.415 120.65 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5145,7 +5145,7 @@
 
   (footprint "Others:SOP65P400X130-8N" (layer "F.Cu")
     (tstamp 87ccd35a-fc61-40e8-b7f0-af85d1c95430)
-    (at 127 92.075 -90)
+    (at 57 92.075 -90)
     (descr "DCT (R-PDSO-G8)")
     (tags "Integrated Circuit")
     (property "Height" "1.3")
@@ -5223,7 +5223,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 87ede1c2-239b-4705-bc92-bfca51ef56e3)
-    (at 176.14 87.63 -90)
+    (at 106.14 87.63 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5276,7 +5276,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 8861a5aa-d5f7-43f6-aab6-f5ec1020f07a)
-    (at 121.015 145.415)
+    (at 51.015 145.415)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -5329,7 +5329,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 898de680-4e53-4be0-a028-d94f1d2012c7)
-    (at 182.245 146.5525 90)
+    (at 112.245 146.5525 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -5382,7 +5382,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 89fba367-d1e2-49c8-80f4-76f08b7aa85c)
-    (at 190.5 146.5525 -90)
+    (at 120.5 146.5525 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -5435,7 +5435,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 8a3858ef-2888-4cd7-ba0f-6de47ce5325d)
-    (at 153.035 125.73)
+    (at 83.035 125.73)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5488,7 +5488,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 8a537203-9913-42ce-b47b-74a3c5a90123)
-    (at 149.225 125.73 180)
+    (at 79.225 125.73 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5541,7 +5541,7 @@
 
   (footprint "Passive:SOT95P230X117-3N" (layer "F.Cu")
     (tstamp 8b086995-74be-4bd5-9e8c-2cf93db46dac)
-    (at 125.095 67.945 90)
+    (at 55.095 67.945 90)
     (descr "sot-23-sm")
     (tags "Diode")
     (property "Height" "1.17")
@@ -5609,7 +5609,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 8e909646-6ba6-4ff2-a83e-f4ea610bc032)
-    (at 144.145 142.875)
+    (at 74.145 142.875)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -5640,7 +5640,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 8ea99ba9-b921-4f1b-92c1-826ff404149e)
-    (at 149.225 123.19)
+    (at 79.225 123.19)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5693,7 +5693,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 8f0b4dc6-706f-48a8-b247-487c374321d5)
-    (at 149.225 120.65)
+    (at 79.225 120.65)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5746,7 +5746,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 8fee77b9-4560-4b97-b85c-0011f5bf7023)
-    (at 106.045 82.55 90)
+    (at 36.045 82.55 90)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -5777,7 +5777,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 904ec5f8-392f-4edd-933a-a6ead4f4d47c)
-    (at 193.675 106.045 90)
+    (at 123.675 106.045 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Ref Mouser" "594-MCU0805PD4999DP5 ")
@@ -5831,7 +5831,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 91c95cd5-e70a-4e26-9bdc-44c2387d778c)
-    (at 120.015 131.445 180)
+    (at 50.015 131.445 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -5884,7 +5884,7 @@
 
   (footprint "Connectors:PinHeader_SWD" (layer "F.Cu")
     (tstamp 922358ae-c514-4bd9-848d-60a54da040e5)
-    (at 102.87 125.095)
+    (at 32.87 125.095)
     (descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
     (tags "Through hole pin header THT 1x05 2.54mm single row")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -5961,7 +5961,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 924ee674-f95f-4fba-9063-ba5cbb6fc531)
-    (at 163.83 87.63 -90)
+    (at 93.83 87.63 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6014,7 +6014,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 95c51e94-8777-4bca-9c81-ba425f3ee56e)
-    (at 128.905 87.265 90)
+    (at 58.905 87.265 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6067,7 +6067,7 @@
 
   (footprint "MCU:SOIC127P600X175-8N" (layer "F.Cu")
     (tstamp 969d1535-a827-4ec8-b0ce-8b1833902aa3)
-    (at 118.11 127.635)
+    (at 48.11 127.635)
     (descr "SO-8")
     (tags "Integrated Circuit")
     (property "Height" "1.75")
@@ -6150,7 +6150,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp 99e5f75c-5254-45e8-86fe-00a0a04026c1)
-    (at 113.665 82.55 90)
+    (at 43.665 82.55 90)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6181,7 +6181,7 @@
 
   (footprint "Isolation:TCMT4106" (layer "F.Cu")
     (tstamp 9a7c0272-3a6c-486c-b5b8-d9788fcb7b00)
-    (at 170.815 98.425 -90)
+    (at 100.815 98.425 -90)
     (descr "16-Lead Plastic Small Outline http://www.vishay.com/docs/49633/sg2098.pdf")
     (tags "SOP 1.27")
     (property "Ref Mouser" "78-TCMT4106")
@@ -6266,7 +6266,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp 9de01cb1-47bc-4271-9da0-bd38b7986623)
-    (at 160.655 105.045 -90)
+    (at 90.655 105.045 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6319,7 +6319,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp 9e79ab1d-ef20-43b7-ad82-b7f2603b9480)
-    (at 151.765 73.2575 -90)
+    (at 81.765 73.2575 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -6372,7 +6372,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp a0473873-dec4-4445-a497-7ef951831f78)
-    (at 102.87 120.015 180)
+    (at 32.87 120.015 180)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -6403,7 +6403,7 @@
 
   (footprint "Passive:CAPAE830X1050N" (layer "F.Cu")
     (tstamp a092bda2-a258-417f-8f6c-da401006f7d7)
-    (at 170.815 71.755 -90)
+    (at 100.815 71.755 -90)
     (descr "10.5-*8.3")
     (tags "Capacitor Polarised")
     (property "Height" "10.5")
@@ -6465,7 +6465,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp a17175b4-eff7-457b-991e-b85e039a0258)
-    (at 140.97 80.645 180)
+    (at 70.97 80.645 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -6522,7 +6522,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp a637f36e-2312-4194-a244-8fcc116ceddf)
-    (at 141.605 123.185 180)
+    (at 71.605 123.185 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6575,7 +6575,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp a64aac7b-3a1b-4fef-bb66-45600fcdf563)
-    (at 116.205 114.3 180)
+    (at 46.205 114.3 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6628,7 +6628,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp a6d1d82f-c3c7-419f-8e73-d096fb32f59f)
-    (at 155.575 105.045 -90)
+    (at 85.575 105.045 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6681,7 +6681,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp a9f5ff6e-4fbe-49dc-a9c6-2893bbd8a3cc)
-    (at 121.06 143.51)
+    (at 51.06 143.51)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -6738,7 +6738,7 @@
 
   (footprint "Others:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp aa82a5b2-355e-4731-b95b-a2d1275daf62)
-    (at 131.445 96.885 -90)
+    (at 61.445 96.885 -90)
     (descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
     (tags "net tie solder jumper bridged")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -6823,7 +6823,7 @@
 
   (footprint "Power:MFGSMF30036X2" (layer "F.Cu")
     (tstamp aacc59fa-d2a5-4d63-b89a-5f32d9f95710)
-    (at 156.21 83.819999 -90)
+    (at 86.21 83.819999 -90)
     (descr "MF-GSMF300/36X-2")
     (tags "Fuse")
     (property "Height" "1.6")
@@ -6879,7 +6879,7 @@
 
   (footprint "Others:DIONM5627X250N" (layer "F.Cu")
     (tstamp ae45eba2-f0aa-4929-abed-74dfe99380f8)
-    (at 164.465 70.485 -90)
+    (at 94.465 70.485 -90)
     (descr "DO-214AC_2021")
     (tags "TVS Diode (Bi-directional)")
     (property "Height" "2.5")
@@ -6937,7 +6937,7 @@
 
   (footprint "Passive:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder" (layer "F.Cu")
     (tstamp afe068d1-165b-4fe2-836c-760d50d2ef8e)
-    (at 179.705 103.378 180)
+    (at 109.705 103.378 180)
     (descr "Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "inductor handsolder")
     (property "Ref Mouser" "710-742792022")
@@ -6992,7 +6992,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp b1207339-b727-4621-ae6a-37f48024320e)
-    (at 145.415 123.19 180)
+    (at 75.415 123.19 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -7045,7 +7045,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp b2873097-2ab6-4159-a650-70e4d320abc4)
-    (at 173.1225 84.455 180)
+    (at 103.1225 84.455 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -7098,7 +7098,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp b41ae820-6e2d-4d93-a23b-81ea6b0949b7)
-    (at 179.33 130.7025 90)
+    (at 109.33 130.7025 90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -7151,7 +7151,7 @@
 
   (footprint "Connectors:SubD26_Interface" (layer "F.Cu")
     (tstamp b483335d-4222-43d1-b066-229991cfb8c2)
-    (at 173.94 58.42 180)
+    (at 103.94 58.42 180)
     (descr "SubD26_Interface")
     (property "Sheetfile" "connecteurs.kicad_sch")
     (property "Sheetname" "Connecteurs & Isolation IO")
@@ -7300,7 +7300,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp b931eb62-00ab-4c8c-a460-4a1aedd3c61a)
-    (at 103.425 143.51 180)
+    (at 33.425 143.51 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -7353,7 +7353,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp bb6859d4-00ea-47b2-b301-e0b04b201b1f)
-    (at 177.165 90.805 180)
+    (at 107.165 90.805 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -7410,7 +7410,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp bdb9fc87-f762-4479-906e-43f5d36209c8)
-    (at 183.14 139.825 -90)
+    (at 113.14 139.825 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -7463,7 +7463,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp bef2c758-ebd3-4a40-a614-5fb913c2fdb1)
-    (at 137.795 73.2575 -90)
+    (at 67.795 73.2575 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -7516,7 +7516,7 @@
 
   (footprint "Power:SOT230P700X180-4N" (layer "F.Cu")
     (tstamp c2d88a7e-d358-4d18-93ea-d7ab9bda06cd)
-    (at 173.99 125.095)
+    (at 103.99 125.095)
     (descr "Package LDO 3.3v 800mA")
     (property "Manufacturer" "Microchip Technology")
     (property "Package" "SOT230P700X180-4N")
@@ -7582,7 +7582,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp c5ab4e4c-2cbb-4ade-91f0-01d408816671)
-    (at 158.75 142.6425 -90)
+    (at 88.75 142.6425 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -7635,7 +7635,7 @@
 
   (footprint "Isolation:HX1188NL" (layer "F.Cu")
     (tstamp c83739f5-a6c2-42e2-9b90-7b18c2d74685)
-    (at 188.595 98.425)
+    (at 118.595 98.425)
     (descr "<b>Pulse Engineering</b><p>H110X, H1121, H1183, H1199, HX1188NL, HX1198, H1302")
     (property "Ref Mouser" "673-HX1188NL")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -7845,7 +7845,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp c8460dc6-7e41-483c-bccc-b4c34db4cea3)
-    (at 103.425 145.415 180)
+    (at 33.425 145.415 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -7902,7 +7902,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp ca564de6-cbfe-485a-92b5-3f91cde2a8a7)
-    (at 179.705 105.41 180)
+    (at 109.705 105.41 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -7955,7 +7955,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp cbcb3c62-b4b9-497f-876f-07c49a510b9a)
-    (at 145.05 80.645)
+    (at 75.05 80.645)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -8008,7 +8008,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp d0200a6d-bfe0-48a3-b57f-ead90fad8f6f)
-    (at 145.415 64.135 180)
+    (at 75.415 64.135 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -8061,7 +8061,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp d0932c58-99c4-48fd-afeb-88cf45c87140)
-    (at 168.125 127.635 90)
+    (at 98.125 127.635 90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -8114,7 +8114,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp d1c3bd52-cdb4-45e7-a76f-8297401079c7)
-    (at 125.095 82.55 -90)
+    (at 55.095 82.55 -90)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -8145,7 +8145,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp d2455e84-a707-494d-a0ff-3d570a8feee3)
-    (at 188.595 146.5525 90)
+    (at 118.595 146.5525 90)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8202,7 +8202,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp d2a56d4c-f1ef-4c7e-a1bc-a2142e8e6d41)
-    (at 168.91 90.805 180)
+    (at 98.91 90.805 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -8259,7 +8259,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp d324a277-3745-462f-88ac-987e586c5ea0)
-    (at 120.65 122.825 90)
+    (at 50.65 122.825 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8312,7 +8312,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp d3b2f309-ad3c-4d41-a6b5-32e077f158c9)
-    (at 102.87 117.475)
+    (at 32.87 117.475)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8343,7 +8343,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp d46b07a1-65ba-438d-b7b3-01ced4f89cc9)
-    (at 115.1 143.51)
+    (at 45.1 143.51)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8400,7 +8400,7 @@
 
   (footprint "MCU:SOIC127P600X175-8N" (layer "F.Cu")
     (tstamp d55e52f7-c51b-411d-a93d-69f0589aded6)
-    (at 109.855 92.075 90)
+    (at 39.855 92.075 90)
     (descr "SO-8")
     (tags "Integrated Circuit")
     (property "Height" "1.75")
@@ -8483,7 +8483,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp daed8fc6-a0ec-4189-ae46-eb8b4ca5f474)
-    (at 134.62 108.585)
+    (at 64.62 108.585)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -8514,7 +8514,7 @@
 
   (footprint "Others:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp dbcab422-8fcb-416e-a831-deb20f89eca7)
-    (at 118.11 121.285 90)
+    (at 48.11 121.285 90)
     (descr "SMD Solder 3-pad Jumper, 1x1.5mm rounded Pads, 0.3mm gap, pads 1-2 bridged with 1 copper strip")
     (tags "net tie solder jumper bridged")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8607,7 +8607,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp dcc1397e-706f-4034-aefa-f693c851c30b)
-    (at 167.885 87.63 -90)
+    (at 97.885 87.63 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -8660,7 +8660,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp dd085d08-555c-40e4-b65a-01b3c1196535)
-    (at 173.11 90.805 180)
+    (at 103.11 90.805 180)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -8717,7 +8717,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp e30cf033-19a6-46a8-a33e-46944862c513)
-    (at 165.1 142.6425 -90)
+    (at 95.1 142.6425 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8770,7 +8770,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp e425771c-096c-47c4-a32c-fb1374264c51)
-    (at 109.14 143.51)
+    (at 39.14 143.51)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -8823,7 +8823,7 @@
 
   (footprint "Others:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" (layer "F.Cu")
     (tstamp e4fb6a37-7a12-47d8-a806-fc2357435b3d)
-    (at 111.125 97.79 -90)
+    (at 41.125 97.79 -90)
     (descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
     (tags "solder jumper open")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -8898,7 +8898,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp e83d0b7e-7a32-41c3-9bd3-6093ed77b524)
-    (at 187.325 106.045 90)
+    (at 117.325 106.045 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Ref Mouser" "594-MCU0805PD4999DP5 ")
@@ -8952,7 +8952,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp e8815bf4-e46a-4299-99c1-69e970d28016)
-    (at 186.69 146.5525 90)
+    (at 116.69 146.5525 90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9005,7 +9005,7 @@
 
   (footprint "Power:CONV_TEL_10-2411WI" (layer "F.Cu")
     (tstamp e9f86133-2321-46f5-bc25-c14e299b0196)
-    (at 143.51 96.519999 -90)
+    (at 73.51 96.519999 -90)
     (descr "DC/DC Isolé 5V 2A")
     (property "MANUFACTURER" "Traco Power")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -9070,7 +9070,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp edadf549-4389-4c05-9f9d-009d00febe76)
-    (at 112.395 130.81 180)
+    (at 42.395 130.81 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9123,7 +9123,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp f2376a29-4279-4777-b6f6-d027806f00ed)
-    (at 126.365 118.745 -90)
+    (at 56.365 118.745 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -9176,7 +9176,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp f294ce66-40ae-419b-ad36-2724339b2ca7)
-    (at 141.605 125.73 180)
+    (at 71.605 125.73 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -9229,7 +9229,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp f330db27-ef9b-4249-bab6-4eacef93ed2c)
-    (at 182.245 92.075 -90)
+    (at 112.245 92.075 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -9282,7 +9282,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp f3fe3dc1-747a-4e28-9be6-96e53b12dd64)
-    (at 137.16 78.105 90)
+    (at 67.16 78.105 90)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -9313,7 +9313,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp f5844be2-24a5-408a-b382-f6e58d2c56cb)
-    (at 144.145 146.685)
+    (at 74.145 146.685)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9344,7 +9344,7 @@
 
   (footprint "Others:TestPoint_Pad_D2.0mm" (layer "F.Cu")
     (tstamp f6d8f3dc-0945-4946-8288-d7cdd7cc4554)
-    (at 102.87 98.425)
+    (at 32.87 98.425)
     (descr "SMD pad as test Point, diameter 2.0mm")
     (tags "test point SMD pad")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -9375,7 +9375,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp f7b12718-5283-4170-b020-0d209308a0eb)
-    (at 189.865 106.045 -90)
+    (at 119.865 106.045 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Ref Mouser" "594-MCU0805PD4999DP5 ")
@@ -9429,7 +9429,7 @@
 
   (footprint "Passive:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder" (layer "F.Cu")
     (tstamp f8b80162-4dd0-4221-849a-2dd56115fd05)
-    (at 188.595 89.535 -90)
+    (at 118.595 89.535 -90)
     (descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Ref Mouser" "581-1206WC102K4T2A")
@@ -9483,7 +9483,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp f90d0e67-82df-40c6-be51-5ad95477c4f3)
-    (at 181.235 139.825 -90)
+    (at 111.235 139.825 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9536,7 +9536,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp f94f69d8-11ba-49ec-8fbd-46e80ae3d1b4)
-    (at 152.4 146.685 180)
+    (at 82.4 146.685 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9589,7 +9589,7 @@
 
   (footprint "Passive:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp f97e20fb-f40a-4afa-9b6c-f42da0e01783)
-    (at 148.345 109.854999)
+    (at 78.345 109.854999)
     (descr "Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "diode handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -9646,7 +9646,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp fa3de7f2-fdfc-4855-a1cf-2f40fe5e7054)
-    (at 183.14 130.7025 90)
+    (at 113.14 130.7025 90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9699,7 +9699,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp fa54a44d-c90d-42c4-a6ce-af3ec7832629)
-    (at 169.18 120.015 180)
+    (at 99.18 120.015 180)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "alimentations.kicad_sch")
@@ -9752,7 +9752,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp fbd32055-2c95-4a42-b4f9-19f909b1ba6e)
-    (at 152.4 144.78 180)
+    (at 82.4 144.78 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9805,7 +9805,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp fe37026e-be77-461e-baf3-2e98dff68052)
-    (at 127.165 145.415)
+    (at 57.165 145.415)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9858,7 +9858,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp fec7f2d2-8039-46cc-9d11-db7d88086821)
-    (at 145.415 125.73 180)
+    (at 75.415 125.73 180)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "connecteurs.kicad_sch")
@@ -9911,7 +9911,7 @@
 
   (footprint "Passive:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (layer "F.Cu")
     (tstamp ff7d0779-c58d-4bbd-8910-75956e4e7754)
-    (at 160.655 142.6425 -90)
+    (at 90.655 142.6425 -90)
     (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
     (tags "capacitor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -9964,7 +9964,7 @@
 
   (footprint "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (layer "F.Cu")
     (tstamp ffa6f0f0-5625-4598-a4b9-4f8b5d16368c)
-    (at 110.49 122.92 -90)
+    (at 40.49 122.92 -90)
     (descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
     (tags "resistor handsolder")
     (property "Sheetfile" "PCB_parafoil_serendipity.kicad_sch")
@@ -10015,9 +10015,32 @@
     )
   )
 
-  (gr_rect locked (start 100 50) (end 200 150)
+  (gr_rect (start 150 50) (end 252 149.9)
+    (stroke (width 0.2) (type default)) (fill none) (layer "Edge.Cuts") (tstamp aa2cc45c-e649-4fdd-8007-6e9ec2f82abf))
+  (gr_rect (start 30 50) (end 130 150)
     (stroke (width 0.2) (type default)) (fill none) (layer "Edge.Cuts") (tstamp f57d41c3-a5b6-458a-bf1d-f05afbd3e2e9))
 
+  (zone (net 0) (net_name "") (layers "*.Adhes" "*.Paste" "*.Mask" "F.Cu" "In1.Cu" "In2.Cu" "B.Cu") (tstamp 44b399f9-38c9-42a7-9dd0-5980b84fcce4) (name "Boitier") (hatch edge 0.5)
+    (connect_pads (clearance 0))
+    (min_thickness 0.25) (filled_areas_thickness no)
+    (keepout (tracks not_allowed) (vias not_allowed) (pads not_allowed) (copperpour not_allowed) (footprints not_allowed))
+    (fill (thermal_gap 0.5) (thermal_bridge_width 0.5))
+    (polygon
+      (pts
+        (xy 150 50)
+        (xy 252 50)
+        (xy 252 51)
+        (xy 252 149.9)
+        (xy 153.5 149.9)
+        (xy 153.5 148.9)
+        (xy 248.5 148.9)
+        (xy 248.5 51)
+        (xy 153.5 51)
+        (xy 153.5 149.9)
+        (xy 150 149.9)
+      )
+    )
+  )
   (group "" (id 0bf7b0fb-2bef-49e8-bdc2-c33343a06e0d)
     (members
       0e933af6-9215-42ae-a5d6-9ecda7418446
@@ -10199,6 +10222,12 @@
       99e5f75c-5254-45e8-86fe-00a0a04026c1
       d55e52f7-c51b-411d-a93d-69f0589aded6
       e4fb6a37-7a12-47d8-a806-fc2357435b3d
+    )
+  )
+  (group "" (id c6096e56-24e9-461b-97bd-06d06ceb2e1e)
+    (members
+      44b399f9-38c9-42a7-9dd0-5980b84fcce4
+      aa2cc45c-e649-4fdd-8007-6e9ec2f82abf
     )
   )
 )
