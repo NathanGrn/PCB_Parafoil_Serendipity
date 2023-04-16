@@ -555,7 +555,7 @@
     (property "Value" "" (at 0 0 0)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Footprint" "Others:TestPoint_Pad_D2.0mm" (at -0.635 -7.62 0)
+    (property "Footprint" "Others:TestPoint_Pad_D1.5mm" (at -0.635 -7.62 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "" (at 0 0 0)
