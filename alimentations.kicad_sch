@@ -2420,7 +2420,7 @@
     (property "Reference" "R1201" (at 193.675 146.05 90)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Value" "1k" (at 191.77 148.59 90)
+    (property "Value" "680" (at 192.405 148.59 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Footprint" "Passive:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 184.15 147.955 0)

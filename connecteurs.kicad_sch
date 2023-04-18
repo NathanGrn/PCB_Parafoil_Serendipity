@@ -9547,7 +9547,7 @@
   (symbol (lib_id "Others:TestPoint") (at 294.005 199.39 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no)
     (uuid d476643c-8f39-423e-b889-b07950157317)
-    (property "Reference" "TP403" (at 295.275 201.295 0)
+    (property "Reference" "TP402" (at 295.275 201.295 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 294.005 199.39 0)
@@ -9563,7 +9563,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/7813d57c-fa2e-4b9e-9613-f6b31d04507c"
-          (reference "TP403") (unit 1)
+          (reference "TP402") (unit 1)
         )
       )
     )
@@ -9943,7 +9943,7 @@
   (symbol (lib_id "Others:TestPoint") (at 294.005 193.675 180) (unit 1)
     (in_bom no) (on_board yes) (dnp no)
     (uuid f1fef058-8b77-4a9b-ac85-3a1db27ba881)
-    (property "Reference" "TP402" (at 295.275 195.58 0)
+    (property "Reference" "TP403" (at 295.275 195.58 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "~" (at 294.005 193.675 0)
@@ -9959,7 +9959,7 @@
     (instances
       (project "PCB_parafoil_serendipity"
         (path "/9b0b9b5c-55b3-4277-a988-4716881df52d/7813d57c-fa2e-4b9e-9613-f6b31d04507c"
-          (reference "TP402") (unit 1)
+          (reference "TP403") (unit 1)
         )
       )
     )
