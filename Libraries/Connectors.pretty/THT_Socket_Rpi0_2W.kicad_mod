@@ -143,48 +143,15 @@
   (pad "38" thru_hole oval (at 1.27 21.59) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (tstamp 88931ee7-d892-4c1c-98a2-bc18fa4bcb37))
   (pad "39" thru_hole oval (at -1.27 24.13) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (tstamp 1588aa39-f712-41a2-aff6-d6a42ee785e2))
   (pad "40" thru_hole oval (at 1.27 24.13) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (tstamp 7e9e76da-ce47-40e4-8f16-5427736e8648))
-  (pad "Mpad" thru_hole circle (at -25.025 -29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp cb5bbade-9ede-46f0-bd0d-a41931949894))
-  (pad "Mpad" thru_hole circle (at -25.025 29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp b3c05de5-d6e5-45a5-8aae-3e691efbd3a0))
-  (pad "Mpad" thru_hole circle (at -24.431891 -30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 3c41f2e4-102f-4caa-aa40-94acf082e54a))
-  (pad "Mpad" thru_hole circle (at -24.431891 -27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 029ed055-5082-4f8a-8686-25089750144a))
-  (pad "Mpad" thru_hole circle (at -24.431891 27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 7d15cad5-2f98-4416-929e-3b6819eea3ec))
-  (pad "Mpad" thru_hole circle (at -24.431891 30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp d343dace-b75d-4a5c-b3d3-d43a3c737221))
-  (pad "Mpad" thru_hole circle (at -23 -31.025) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 733797c6-e90d-4f47-9dde-b9e4d7fec839))
   (pad "Mpad" thru_hole circle (at -23 -29) (size 5.4 5.4) (drill 2.7) (layers "*.Cu" "*.Mask") (tstamp b2129722-0065-491f-a06c-0f667c3cf714))
-  (pad "Mpad" thru_hole circle (at -23 -26.975) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 8d589614-2514-41eb-8766-c6ba4c392aef))
-  (pad "Mpad" thru_hole circle (at -23 26.975) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp e7c6ebb0-1a90-49b4-b74c-a1f0d46b443e))
   (pad "Mpad" thru_hole circle (at -23 29) (size 5.4 5.4) (drill 2.7) (layers "*.Cu" "*.Mask") (tstamp ab239a2c-a681-47e1-bd75-da5011e1a873))
-  (pad "Mpad" thru_hole circle (at -23 31.025) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 9509aa2b-3f24-45b0-a2de-5795998eb8f0))
-  (pad "Mpad" thru_hole circle (at -21.568109 -30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp f5e92898-9a1b-4b9b-b20d-b5f835dfe7da))
-  (pad "Mpad" thru_hole circle (at -21.568109 -27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 36f0fdcb-76cd-4ce6-acbc-adec856ab498))
-  (pad "Mpad" thru_hole circle (at -21.568109 27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp a73e4a02-4a44-4644-9e68-9213060ba1d2))
-  (pad "Mpad" thru_hole circle (at -21.568109 30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 2a197515-4eb4-486b-bbde-a3db662646dd))
-  (pad "Mpad" thru_hole circle (at -20.975 -29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 58584e47-fd36-4d05-b002-5755a3a10483))
-  (pad "Mpad" thru_hole circle (at -20.975 29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp f2b45dbc-98a0-4410-b93e-0b34bcdfb93f))
-  (pad "Mpad" thru_hole circle (at -2.025 -29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 5344d8de-bff7-4252-9848-56988c9937f2))
-  (pad "Mpad" thru_hole circle (at -2.025 29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 4bf66f2c-f1ce-42f8-a371-5b7f3a61bef1))
-  (pad "Mpad" thru_hole circle (at -1.431891 -30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp b37a50b5-b223-4288-95c6-a6a7c943ea06))
-  (pad "Mpad" thru_hole circle (at -1.431891 -27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 9c2cb086-f80b-49eb-b98a-fffc0e9e57bd))
-  (pad "Mpad" thru_hole circle (at -1.431891 27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 99618607-ea8f-445a-a0bb-08af0a6a6181))
-  (pad "Mpad" thru_hole circle (at -1.431891 30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp eda4e699-4bda-4c84-bb44-d788f678e33f))
-  (pad "Mpad" thru_hole circle (at 0 -31.025) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 2525ef35-d106-41c1-b719-10a0d47dc6f1))
   (pad "Mpad" thru_hole circle (at 0 -29) (size 5.4 5.4) (drill 2.7) (layers "*.Cu" "*.Mask") (tstamp 5b3e8e37-0079-4656-8ba3-e73dd40820f7))
-  (pad "Mpad" thru_hole circle (at 0 -26.975) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 97511460-0eb6-4c20-9df2-58659e3f16c9))
-  (pad "Mpad" thru_hole circle (at 0 26.975) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 6c1d12b2-8d02-4574-bc77-7e9f298c5645))
   (pad "Mpad" thru_hole circle (at 0 29) (size 5.4 5.4) (drill 2.7) (layers "*.Cu" "*.Mask") (tstamp 10fa297c-8a3a-4cba-9a95-d61035228a64))
-  (pad "Mpad" thru_hole circle (at 0 31.025) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 32d14f96-df76-4672-a242-24c9eb2d0546))
-  (pad "Mpad" thru_hole circle (at 1.431891 -30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp f2304ea0-5ed9-4789-922e-5dda588a463c))
-  (pad "Mpad" thru_hole circle (at 1.431891 -27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 61f9b1e8-71cb-4de1-ba48-c8f616b8e756))
-  (pad "Mpad" thru_hole circle (at 1.431891 27.568109) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 63ae0561-d3d9-45dc-9ec9-ff6342a64e5d))
-  (pad "Mpad" thru_hole circle (at 1.431891 30.431891) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 5eefb590-4dd0-4394-af51-71a1e942624d))
-  (pad "Mpad" thru_hole circle (at 2.025 -29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp 6d6c8fbc-bef1-465e-9e64-1cefa4d29358))
-  (pad "Mpad" thru_hole circle (at 2.025 29) (size 0.8 0.8) (drill 0.5) (layers "*.Cu" "*.Mask") (tstamp ac68f411-fe61-4d85-a79a-a99fcdeeb530))
   (group "" (id 9967b87b-0b9d-4f0f-a6b9-17d1d4075365)
     (members
       007b1cc5-1689-4c79-9658-cbb90707c280
       00feb930-e925-48e5-b4ed-4f934a1da730
       01558b07-a5d1-4014-add8-561999fd3b5f
-      029ed055-5082-4f8a-8686-25089750144a
       06cc05f4-f54e-4ca1-bfa9-5520911a7deb
       0a1c6d8c-9f6c-4c54-8eba-66d88cded0b6
       10fa297c-8a3a-4cba-9a95-d61035228a64
@@ -201,31 +168,23 @@
       22c713a5-441f-4f41-8c4e-9bc744bdd528
       23ebf3cc-4bf6-4eba-8247-35276bcae046
       24533a45-6335-47bf-a6d2-fd3256d1d784
-      2525ef35-d106-41c1-b719-10a0d47dc6f1
       25a460aa-2be7-4c92-8f6d-a8a820209106
       273ff3fe-b446-4393-9c78-2b16d76b5874
-      2a197515-4eb4-486b-bbde-a3db662646dd
       2a6ba567-d241-45a8-bb52-20aed0a944f5
       316a1e96-bc7b-4bcc-b1b3-1fadf7796b9d
       3192ad94-5be3-4b30-b4d6-19286ecac5a0
       32199c4f-03bf-4dea-9320-ba24b857b19c
-      32d14f96-df76-4672-a242-24c9eb2d0546
       36127eb6-2c7c-40ff-9f79-3bbf25179423
-      36f0fdcb-76cd-4ce6-acbc-adec856ab498
       3be490e9-c4ce-4bb2-bbf8-17270b1e39d6
-      3c41f2e4-102f-4caa-aa40-94acf082e54a
       3dfaf198-adcd-468f-8549-14e15a5c6dd8
       42e8dd6b-6647-4061-bc9a-48c83d4a35d9
       4445d1ec-011a-41cd-b3be-d19842d3946a
       47773243-d9e9-4a0a-b228-5b520e70fb7a
       49e6d536-d198-40f9-ab78-85d095437d55
       4be91c5b-3b34-43f4-b3b0-20630fa37543
-      4bf66f2c-f1ce-42f8-a371-5b7f3a61bef1
       52803871-8e88-4c52-9245-5ec7820128a6
       52bf87e1-80f7-4355-8b22-afeba81f1f41
-      5344d8de-bff7-4252-9848-56988c9937f2
       55a4440a-95bd-4838-93a9-219ab89a82c3
-      58584e47-fd36-4d05-b002-5755a3a10483
       593320ba-0abf-4586-94db-474aa1b1c9ed
       596f56ce-c005-4170-b7b5-5a79bc25f44d
       59c34195-5f01-4ab9-b702-c7d7ab3d7626
@@ -233,44 +192,28 @@
       5b3e8e37-0079-4656-8ba3-e73dd40820f7
       5c28d0b1-8142-423e-a73a-449ce5c8f220
       5c7a204f-b60a-482c-b91e-c3c60f7945e2
-      5eefb590-4dd0-4394-af51-71a1e942624d
       614b923b-da54-4a8c-99ea-04b2df7ca859
-      61f9b1e8-71cb-4de1-ba48-c8f616b8e756
       63662ceb-86d5-470d-9211-cbf199b4b4cf
-      63ae0561-d3d9-45dc-9ec9-ff6342a64e5d
       63beaccb-8230-4a92-af15-809077e44539
       64da9828-be58-4eac-9d52-fd93ed861b4e
       67c8ccd1-2ea2-4236-8657-1580119928b2
-      6c1d12b2-8d02-4574-bc77-7e9f298c5645
       6c214c1c-d518-4291-b3f2-49973a22c66a
       6d6068b5-5b0d-4d40-bd4f-325722ff4187
-      6d6c8fbc-bef1-465e-9e64-1cefa4d29358
       6dfacf0e-5d67-4e35-9dbd-4992ab1197b9
       70035abf-9de5-4606-bb30-a00dadb5ea2e
-      733797c6-e90d-4f47-9dde-b9e4d7fec839
-      7d15cad5-2f98-4416-929e-3b6819eea3ec
       7e9e76da-ce47-40e4-8f16-5427736e8648
       87970bf5-78d7-49d0-93da-622877166ca8
       88931ee7-d892-4c1c-98a2-bc18fa4bcb37
-      8d589614-2514-41eb-8766-c6ba4c392aef
       92fc0fd7-843d-4905-a925-76c326685f8d
-      9509aa2b-3f24-45b0-a2de-5795998eb8f0
-      97511460-0eb6-4c20-9df2-58659e3f16c9
       9811d83b-c459-492d-9053-9280d507463f
       98228c32-ead2-48cb-a0e2-012df3c1a376
-      99618607-ea8f-445a-a0bb-08af0a6a6181
       996c2e43-1e23-4e4b-aa16-3c8d97119df0
       9c22e3a2-a5a7-419e-aff9-8b36929a2bdc
-      9c2cb086-f80b-49eb-b98a-fffc0e9e57bd
       a42e8076-8e94-406e-a127-37b9945d3a1b
       a4f2c0ed-ad98-460c-bea5-46073963e26d
-      a73e4a02-4a44-4644-9e68-9213060ba1d2
       ab239a2c-a681-47e1-bd75-da5011e1a873
-      ac68f411-fe61-4d85-a79a-a99fcdeeb530
       ad747e81-9286-4536-bcfa-da1ee97be606
       b2129722-0065-491f-a06c-0f667c3cf714
-      b37a50b5-b223-4288-95c6-a6a7c943ea06
-      b3c05de5-d6e5-45a5-8aae-3e691efbd3a0
       b93ed48d-37ea-47b9-a1b0-0b4973feabc4
       ba2ac8cb-5cf9-44e8-845c-0ab6d18ae8b5
       bc1a92e1-7a94-4453-b34c-041a2f6e4b5e
@@ -281,28 +224,21 @@
       c95b0e95-28ed-48e5-8358-baaaa2d8744d
       c985b040-4de1-4b35-92ac-80f00c514c66
       ca132af2-91b0-47c7-9f74-d5d23b406bd0
-      cb5bbade-9ede-46f0-bd0d-a41931949894
       cbade927-f580-4786-ae4b-28ae62b2ec90
       cc4c00bf-bfbe-44fc-8d50-81602a1b2272
       d0fec66b-95a6-44e0-acb9-1bb8242420a2
       d2f805c3-82c6-441b-96f5-400b5758d2ce
-      d343dace-b75d-4a5c-b3d3-d43a3c737221
       d3f89ca5-9785-483a-b5d0-c844a9ba0a33
       e08688f2-3e77-49f2-8cca-28247fe6d452
       e28c31ac-5a59-4d74-ab77-9e280b1b5c83
       e34875c2-4fc6-47f1-81c2-5c26bcf140a7
       e51c0284-0d64-4068-a477-d7b662080224
-      e7c6ebb0-1a90-49b4-b74c-a1f0d46b443e
       e9eddace-95df-4183-a52c-ac3dd242aea1
       ec74bf1e-95ca-49e9-bc64-ed3ec1fdbe75
-      eda4e699-4bda-4c84-bb44-d788f678e33f
       f0ba12ba-a70e-466e-82c3-a721bea2265e
       f0da875f-d21d-406e-962a-7088e60d04b1
-      f2304ea0-5ed9-4789-922e-5dda588a463c
-      f2b45dbc-98a0-4410-b93e-0b34bcdfb93f
       f3c7e45d-44a3-44d0-bd7c-4daaf18d4a1f
       f48eb9c6-bb96-4502-9b80-6d327f87b1c9
-      f5e92898-9a1b-4b9b-b20d-b5f835dfe7da
       fe92028f-d1fd-446c-84cf-a5e0e098640c
     )
   )

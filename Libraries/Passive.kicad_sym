@@ -9,7 +9,7 @@
     (property "Footprint" "Passive:SOT95P230X117-3N" (at 16.51 -94.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
-    (property "Datasheet" "" (at 16.51 -194.92 0)
+    (property "Datasheet" "https://www.mouser.fr/datasheet/2/54/CDSOT23-SM712-1635169.pdf" (at 16.51 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "Height" "1.17" (at 16.51 -394.92 0)
