@@ -1776,6 +1776,11 @@
     (uuid ff1cf972-bc9b-4380-ba21-8787edb1d6a2)
   )
 
+  (rectangle (start 15.875 55.245) (end 49.53 69.85)
+    (stroke (width 0.5) (type solid))
+    (fill (type none))
+    (uuid 2791892e-c1d4-406b-955b-467c0fc72a5f)
+  )
   (rectangle (start 53.34 166.37) (end 172.72 194.31)
     (stroke (width 0.5) (type dash))
     (fill (type none))
@@ -1841,6 +1846,10 @@
     (effects (font (size 2.54 2.54) (thickness 0.508) bold) (justify left bottom))
     (uuid 9333d21c-c1ee-4183-9e0c-ef5f722cf0d6)
   )
+  (text "Vin :\n9-32 VDC" (at 22.225 66.675 0)
+    (effects (font (size 2.54 2.54) (thickness 0.508) bold) (justify left bottom))
+    (uuid b516eb23-02d7-40ba-b778-a26ea1efefa7)
+  )
   (text "Protection alim sortie de puissance\n(Puissance dynamixel)"
     (at 54.61 175.26 0)
     (effects (font (size 2.54 2.54) (thickness 0.508) bold) (justify left bottom))
@@ -1850,7 +1859,7 @@
     (effects (font (size 2.54 2.54) (thickness 0.508) bold) (justify left bottom))
     (uuid d2145977-65d7-4a56-902d-0631f577b273)
   )
-  (text "Selection d'alim pour l'isolation\ngalvanique signaux cote \"fusée\""
+  (text "Selection d'alim pour l'isolation\ngalvanique signaux cote avionique\n"
     (at 209.55 127 0)
     (effects (font (size 2.54 2.54) (thickness 0.508) bold) (justify left bottom))
     (uuid ee1afc0a-56f1-42ff-80be-27a47c90228e)
