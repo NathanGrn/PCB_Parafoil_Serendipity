@@ -1,0 +1,3 @@
+[submodule "uart_fullduplex2halfduplex_stm32c011"]
+	path = uart_fullduplex2halfduplex_stm32c011
+	url = https://gitlab.com/flight-controllers/parafoil-controller/uart_fullduplex2halfduplex_stm32c011.git
