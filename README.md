@@ -2,13 +2,14 @@
 
 ## Description
 PCB for an autonomous parafoil guidance system integrated in Serendipity, an experimental rocket developed in-house at CNES by the PERSEUS project.
+Documentation : [Project technical note](Docs/NOTE_TECHNIQUE_SERENDIPITY_PARAFOIL_ELEC.pdf).
 
 ## Authors and acknowledgment
-Nathan GARNIER
-Alexis MOYART
+Author : Nathan GARNIER
+Reviewer : Alexis MOYART
 
 ## License
-*¯\_(ツ)_/¯*
+CERN-OHL-P v2
 
 ## Project status
-WIP++
+Done : PCB Working perfectly
