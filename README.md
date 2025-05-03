@@ -1,4 +1,5 @@
 # PCB_Parafoil_Serendipity
+<img src="Docs/Annexes/iso_noRpi_picture.png" width="500">
 
 ## Description
 PCB for an autonomous parafoil guidance system integrated in Serendipity, an experimental rocket developed in-house at CNES by the PERSEUS project.  
